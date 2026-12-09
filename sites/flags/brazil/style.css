@@ -1,0 +1,120 @@
+/* CAFÉ SOLAR — VEJA grammar: poster diagonals, heavy type
+   Palette: white 60 / yellow #FFDF00 25 / green #009C3B 10 / navy #002776 5 */
+:root{
+  --yellow:#FFDF00;
+  --green:#009C3B;
+  --navy:#002776;
+  --ink:#1c1c1c;
+  --gray:#8a8a8a;
+  --sans:"Archivo","Noto Sans JP",sans-serif;
+  --jp:"Noto Sans JP",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--jp);color:var(--ink);background:#fff;line-height:1.8;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+
+/* ---------- Masthead ---------- */
+.masthead{max-width:1440px;margin:0 auto;display:flex;justify-content:space-between;
+  align-items:flex-start;padding:36px 60px 26px}
+.masthead-logo{font-family:var(--sans);font-weight:900;color:var(--navy);
+  font-size:clamp(38px,5vw,72px);line-height:1;letter-spacing:.005em}
+.masthead-issue{font-size:11.5px;letter-spacing:.16em;color:var(--ink);padding-top:10px}
+.yellow-bar{height:16px;background:var(--yellow)}
+
+/* ---------- Hero ---------- */
+.hero{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:1fr 1.15fr;
+  gap:50px;padding:64px 60px 70px;align-items:start}
+.hero-title{font-family:var(--sans);font-weight:900;color:var(--navy);
+  font-size:clamp(56px,7.2vw,104px);line-height:1.06;letter-spacing:.005em}
+.hero-copy{font-size:19px;font-weight:500;color:var(--ink);padding-top:26px;letter-spacing:.06em}
+.hero-photo img{width:100%;height:auto;aspect-ratio:820/900;object-fit:cover}
+
+/* ---------- Diagonal bands ---------- */
+.diag{height:64px;width:104%;margin-left:-2%}
+.diag-yellow{background:var(--yellow);transform:rotate(-1.7deg)}
+
+/* ---------- Sections ---------- */
+.section-title{font-family:var(--sans);font-weight:800;color:var(--navy);
+  font-size:clamp(22px,2.4vw,32px);letter-spacing:.04em;padding-bottom:26px}
+.section-title .jp{font-family:var(--jp);font-weight:700;font-size:.82em}
+
+/* Torra */
+.torra{max-width:1440px;margin:0 auto;padding:56px 60px 0}
+.torra-photos{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.torra-photos img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.meter-label{font-family:var(--sans);font-weight:800;color:var(--navy);
+  font-size:13.5px;letter-spacing:.1em;padding:30px 0 10px}
+.meter{position:relative;height:22px;
+  background:linear-gradient(90deg,#FFDF00 0%,#c98f2e 45%,#5a3413 75%,#140b04 100%)}
+.meter-marker{position:absolute;top:-7px;left:76%;width:14px;height:36px;background:var(--green)}
+.meter-scale{display:flex;justify-content:space-between;
+  font-size:11.5px;color:var(--navy);padding-top:8px}
+
+/* O Café */
+.cafe{max-width:1440px;margin:0 auto;padding:70px 60px 0}
+.cafe-photo img{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding-top:36px}
+.menu-item{display:flex;gap:22px;align-items:flex-start}
+.menu-item figure{width:110px;flex:none}
+.menu-item figure img{width:110px;height:110px;object-fit:cover}
+.menu-item h4{font-family:var(--sans);font-weight:800;color:var(--navy);font-size:21px;line-height:1.3}
+.menu-jp{font-size:12.5px;color:var(--ink);padding-top:2px}
+.price{color:var(--green);font-weight:700;font-size:18px;padding-top:6px}
+
+/* ---------- Green band ---------- */
+.band-wrap{overflow:hidden;padding:90px 0 10px}
+.band{background:var(--green);transform:rotate(-1.7deg);width:104%;margin-left:-2%;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:44px calc(2% + 60px)}
+.band-text h3{font-family:var(--sans);font-weight:900;color:#fff;
+  font-size:clamp(24px,3vw,40px);letter-spacing:.03em;line-height:1.2}
+.band-text p{color:#fff;font-size:15px;padding-top:4px}
+.band-btn{background:#fff;color:var(--green);text-decoration:none;font-weight:700;
+  font-size:14.5px;letter-spacing:.14em;padding:16px 46px;white-space:nowrap;transition:.3s}
+.band-btn:hover{background:var(--yellow);color:var(--navy)}
+
+/* ---------- Footer ---------- */
+.footer{position:relative;text-align:center;padding:64px 60px 48px;max-width:1440px;margin:0 auto}
+.footer-logo{font-family:var(--sans);font-weight:900;color:var(--navy);
+  font-size:19px;letter-spacing:.18em}
+.footer-copy{font-size:11px;color:var(--gray);padding-top:8px}
+.palette{position:absolute;right:60px;bottom:48px;display:flex;align-items:center;gap:7px}
+.chip{width:17px;height:17px;display:inline-block}
+.chip-white{background:#fff;border:1px solid #bbb}
+.chip-yellow{background:var(--yellow)}
+.chip-green{background:var(--green)}
+.chip-navy{background:var(--navy)}
+.palette-text{font-size:9.5px;color:var(--gray);letter-spacing:.06em;margin-left:6px}
+
+@media (max-width:900px){
+  .masthead,.hero,.torra,.cafe{padding-left:24px;padding-right:24px}
+  .hero{grid-template-columns:1fr}
+  .torra-photos,.menu{grid-template-columns:1fr}
+  .band{flex-direction:column;gap:22px;text-align:center}
+  .palette{position:static;justify-content:center;margin-top:24px}
+}
+
+/* ---------- Detail pass ---------- */
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--yellow);color:var(--navy)}
+a,button{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+section[id]{scroll-margin-top:24px}
+.torra-photos figure{overflow:hidden}
+.torra-photos img{transition:transform .6s ease}
+.torra-photos figure:hover img{transform:scale(1.04)}
+.cafe-photo{overflow:hidden}
+.cafe-photo img{transition:transform .8s ease}
+.cafe-photo:hover img{transform:scale(1.02)}
+.menu-item{transition:transform .35s ease}
+.menu-item:hover{transform:translateX(6px)}
+.menu-item figure img{transition:transform .5s ease}
+.menu-item:hover figure img{transform:scale(1.06)}
+.meter-marker{box-shadow:0 0 0 3px rgba(0,156,59,.25)}
+.band-btn:active{transform:translateY(1px)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}

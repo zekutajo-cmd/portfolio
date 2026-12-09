@@ -1,0 +1,120 @@
+/* BETHLEHEM CRAFT — editorial serif, flag triangle accent
+   Palette: white / green #007A3D / black #1A1A1A / red #EE1C25 */
+:root{
+  --green:#007A3D;
+  --black:#1A1A1A;
+  --red:#EE1C25;
+  --gray:#8a8a8a;
+  --line:#d9d9d9;
+  --serif:"Playfair Display","Noto Sans JP",serif;
+  --sans:"Noto Sans JP",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--black);background:#fff;line-height:1.85;font-weight:300}
+img{display:block;max-width:100%}
+a{color:inherit}
+
+/* Top bars: black + green */
+.top-bars{display:flex;flex-direction:column}
+.bar-black{height:8px;background:var(--black)}
+.bar-green{height:5px;background:var(--green)}
+
+/* ---------- Masthead ---------- */
+.masthead{max-width:1440px;margin:0 auto;padding:34px 60px 0}
+.masthead-row{display:flex;justify-content:space-between;align-items:flex-start;
+  border-bottom:1px solid var(--black);padding-bottom:18px}
+.masthead-logo{font-family:var(--serif);font-weight:700;color:var(--black);
+  font-size:clamp(32px,4.2vw,58px);line-height:1.05;letter-spacing:.02em}
+.masthead-issue{font-size:11.5px;letter-spacing:.16em;padding-top:12px}
+.masthead-nav{display:flex;gap:9px;padding-top:13px;
+  font-size:10.5px;letter-spacing:.3em}
+.masthead-nav a{text-decoration:none}
+.masthead-nav a:hover{color:var(--green)}
+.masthead-nav span{color:var(--gray)}
+
+/* ---------- Hero ---------- */
+.hero{max-width:1440px;margin:0 auto;position:relative;
+  display:grid;grid-template-columns:1.5fr 1fr;gap:56px;
+  padding:48px 60px 0}
+.hero-triangle{position:absolute;left:0;top:6px;width:120px;height:760px;
+  background:var(--red);clip-path:polygon(0 12%,100% 50%,0 88%);z-index:2}
+.hero-photo{padding-left:70px}
+.hero-photo img{width:100%;height:auto;aspect-ratio:880/760;object-fit:cover}
+.hero-text{display:flex;flex-direction:column;justify-content:center;padding-bottom:60px}
+.hero-title{font-family:var(--serif);font-weight:600;color:var(--black);
+  font-size:clamp(34px,3.6vw,52px);line-height:1.28}
+.hero-copy{font-size:16.5px;font-weight:500;letter-spacing:.08em;padding-top:24px}
+.hero-star{width:44px;height:44px;margin-top:30px}
+
+/* ---------- Sections ---------- */
+.section-title{font-family:var(--serif);font-weight:700;color:var(--black);
+  font-size:clamp(21px,2.2vw,29px);letter-spacing:.06em;padding-bottom:28px}
+.section-title .jp{font-family:var(--sans);font-weight:700;font-size:.8em;margin-left:2.2em}
+
+/* Collection */
+.collection{max-width:1440px;margin:0 auto;padding:100px 60px 0}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.card{border:1px solid var(--black);padding:20px 20px 26px}
+.card figure{overflow:hidden}
+.card img{width:100%;height:auto;aspect-ratio:16/10.5;object-fit:cover;transition:transform .6s}
+.card:hover img{transform:scale(1.03)}
+.card h4{font-family:var(--serif);font-weight:600;font-size:22px;padding:18px 4px 0}
+.card-jp{font-size:12.5px;padding:2px 4px 0}
+.price{color:var(--green);font-weight:700;font-size:16.5px;padding:8px 4px 0}
+
+/* Story */
+.story{max-width:1440px;margin:0 auto;padding:100px 60px 0}
+.story-photo img{width:100%;height:auto;aspect-ratio:21/8.5;object-fit:cover}
+.story-text{text-align:center;font-size:15px;line-height:2.1;padding:34px 0 44px}
+
+/* ---------- Order band ---------- */
+.band{max-width:1440px;margin:70px auto 0;background:var(--green);
+  display:flex;justify-content:space-between;align-items:center;padding:40px 60px}
+.band-title{font-family:var(--serif);font-weight:700;color:#fff;
+  font-size:clamp(21px,2.2vw,29px);letter-spacing:.06em}
+.band-jp{font-family:var(--sans);font-weight:500;font-size:.72em;margin-left:1.6em;letter-spacing:.1em}
+.band-btn{color:#fff;text-decoration:none;border:1.5px solid #fff;
+  font-size:13.5px;letter-spacing:.24em;padding:14px 52px;transition:.3s}
+.band-btn:hover{background:#fff;color:var(--green)}
+
+/* ---------- Footer ---------- */
+.footer{position:relative;text-align:center;padding:58px 60px 48px;max-width:1440px;margin:0 auto}
+.footer-logo{font-family:var(--serif);font-weight:700;letter-spacing:.14em;font-size:17px}
+.footer-copy{font-size:11px;color:var(--gray);padding-top:8px}
+.palette{position:absolute;right:60px;bottom:48px;display:flex;align-items:center;gap:7px}
+.chip{width:17px;height:17px;display:inline-block}
+.chip-white{background:#fff;border:1px solid #bbb}
+.chip-green{background:var(--green)}
+.chip-black{background:var(--black)}
+.chip-red{background:var(--red)}
+.palette-text{font-size:9.5px;color:var(--gray);letter-spacing:.06em;margin-left:6px}
+
+@media (max-width:900px){
+  .masthead,.hero,.collection,.story{padding-left:24px;padding-right:24px}
+  .hero{grid-template-columns:1fr}
+  .hero-triangle{display:none}
+  .hero-photo{padding-left:0}
+  .cards{grid-template-columns:1fr}
+  .band{flex-direction:column;gap:22px;text-align:center}
+  .palette{position:static;justify-content:center;margin-top:24px}
+}
+
+/* ---------- Detail pass ---------- */
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--green);color:#fff}
+a,button{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+section[id]{scroll-margin-top:24px}
+.masthead-nav a{position:relative}
+.masthead-nav a::after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:1px;background:var(--green);transition:width .3s}
+.masthead-nav a:hover::after{width:100%}
+.card{transition:transform .45s ease,box-shadow .45s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(26,26,26,.14)}
+.hero-star{transition:transform .6s ease}
+.hero-text:hover .hero-star{transform:rotate(45deg)}
+.band-btn:active{transform:translateY(1px)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}

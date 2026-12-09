@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PUU &amp; LÖYLY — 湖畔サウナコテージ</title>
+<meta name="description" content="静けさは、贅沢。フィンランドの湖畔に佇むサウナコテージ「PUU & LÖYLY」。薪サウナとアヴァント、雪の森。1泊 ¥24,000〜（2名・サウナ付き）。">
+<link rel="icon" href="data:image/svg+xml,<svg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'><rect%20width='64'%20height='64'%20fill='%23002F6C'/><text%20x='32'%20y='43'%20font-family='Georgia,serif'%20font-size='32'%20fill='%23ffffff'%20text-anchor='middle'>P</text></svg>">
+<meta name="theme-color" content="#002F6C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PUU &amp; LÖYLY — 湖畔サウナコテージ">
+<meta property="og:description" content="静けさは、贅沢。フィンランドの湖畔に佇むサウナコテージ「PUU & LÖYLY」。薪サウナとアヴァント、雪の森。1泊 ¥24,000〜（2名・サウナ付き）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-row">
+    <h1 class="masthead-logo">PUU &amp; LÖYLY</h1>
+    <span class="masthead-issue">No. 005 — HELSINKI</span>
+  </div>
+  <nav class="masthead-nav" aria-label="メインナビゲーション">
+    <a href="#sauna">SAUNA</a><span>/</span>
+    <a href="#stay">STAY</a><span>/</span>
+    <a href="#booking">BOOKING</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <figure class="hero-photo">
+      <img src="assets/hero.jpg" alt="夕暮れの湖畔に佇むサウナコテージ" width="1320" height="740">
+    </figure>
+    <h2 class="hero-title">Hiljisuus on ylellisyyttä.</h2>
+    <p class="hero-copy">静けさは、贅沢。</p>
+  </section>
+
+  <!-- SAUNA -->
+  <section class="block" id="sauna">
+    <figure class="block-photo">
+      <img src="assets/sauna.jpg" alt="薪サウナの室内" loading="lazy">
+    </figure>
+    <p class="block-label">SAUNA — 薪サウナ</p>
+    <p class="block-text">薪ストーブで温める本格サウナ。ロウリュの蒸気が、体の芯まで温めます。</p>
+  </section>
+
+  <!-- LIVING -->
+  <section class="block block-right" id="stay">
+    <figure class="block-photo">
+      <img src="assets/living.jpg" alt="湖の見えるリビング" loading="lazy">
+    </figure>
+    <p class="block-label">LIVING — 湖の見えるリビング</p>
+    <p class="block-text">大きな窓の向こうは、静かな湖。暖炉の火と、木の香りに包まれる時間。</p>
+  </section>
+
+  <!-- AVANTO -->
+  <section class="block block-narrow">
+    <figure class="block-photo">
+      <img src="assets/avanto.jpg" alt="雪に覆われた冬のコテージ" loading="lazy">
+    </figure>
+    <p class="block-label">AVANTO — 冬の氷水浴</p>
+    <p class="block-text">サウナのあとは、氷の穴へ。フィンランドの冬に欠かせないアヴァント体験。</p>
+  </section>
+
+  <!-- FOREST -->
+  <section class="block block-right">
+    <figure class="block-photo">
+      <img src="assets/forest.jpg" alt="雪の森とコテージ" loading="lazy">
+    </figure>
+    <p class="block-label">FOREST — 雪の森</p>
+    <p class="block-text">コテージの裏は、白銀の森。スノーシューを履いて、静寂の中を歩く。</p>
+  </section>
+
+  <!-- PRICE + BOOKING -->
+  <section class="booking" id="booking">
+    <p class="price">1泊 ¥24,000〜（2名・サウナ付き）</p>
+    <form class="booking-bar" action="#booking" method="get">
+      <label class="field">
+        <span>CHECK-IN</span>
+        <input type="date" name="checkin" value="2026-12-19" required>
+      </label>
+      <label class="field">
+        <span>CHECK-OUT</span>
+        <input type="date" name="checkout" value="2026-12-21" required>
+      </label>
+      <label class="field">
+        <span>GUESTS</span>
+        <select name="guests">
+          <option value="1">1名</option>
+          <option value="2" selected>2名</option>
+          <option value="3">3名</option>
+          <option value="4">4名</option>
+        </select>
+      </label>
+      <button type="submit" class="booking-btn">空きを確認する</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer-logo">PUU &amp; LÖYLY</p>
+  <p class="footer-copy">© 2026 PUU &amp; LÖYLY</p>
+  <p class="palette" aria-hidden="true">
+    <span class="chip chip-white"></span><span class="chip chip-deep"></span><span class="chip chip-pale"></span>
+    <span class="palette-text">PALETTE #FFFFFF / #002F6C / #DCE6F2</span>
+  </p>
+</footer>
+
+</body>
+</html>

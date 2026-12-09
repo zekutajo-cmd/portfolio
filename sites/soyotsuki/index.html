@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>そよつき歯科クリニック｜ページ一覧（WordPress版）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFFFFF; --main:#3E7C6B; --accent:#78A9C4; --text:#455A64; --card:#E5F3EF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--text);font-family:"Noto Sans JP",sans-serif;line-height:1.9;font-size:15px;}
+  .wrap{max-width:880px;margin:0 auto;padding:56px 24px 72px;}
+  .kicker{font-size:11px;letter-spacing:.28em;color:var(--accent);margin-bottom:14px;}
+  h1{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:32px;letter-spacing:.06em;color:var(--main);line-height:1.4;}
+  .sub{margin-top:8px;font-size:13px;letter-spacing:.08em;opacity:.75;}
+  .hero{margin:34px 0 6px;border-radius:8px;overflow:hidden;}
+  .hero img{display:block;width:100%;height:auto;}
+  .lead{margin-top:26px;}
+  .note{margin-top:20px;background:var(--card);border:1px solid #CBE3DA;border-radius:8px;padding:16px 20px;font-size:13px;line-height:1.8;}
+  h2{margin:44px 0 18px;font-size:13px;letter-spacing:.24em;color:var(--main);border-bottom:2px solid var(--accent);padding-bottom:10px;}
+  .pages{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  @media(max-width:620px){ .pages{grid-template-columns:1fr;} h1{font-size:26px;} }
+  .pages a{
+    display:flex;justify-content:space-between;align-items:center;gap:12px;
+    background:var(--card);border:1px solid #CBE3DA;border-radius:8px;
+    padding:16px 20px;text-decoration:none;color:var(--text);transition:border-color .2s, transform .2s;
+  }
+  .pages a:hover{border-color:var(--accent);transform:translateY(-2px);}
+  .pages .t{font-weight:500;letter-spacing:.04em;}
+  .pages .go{font-size:11px;letter-spacing:.16em;color:var(--accent);flex:none;}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid #CBE3DA;font-size:12px;opacity:.75;line-height:1.9;}
+  footer a{color:var(--main);}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">PORTFOLIO — WORDPRESS</div>
+  <h1>そよつき歯科クリニック</h1>
+  <p class="sub">一般・小児・予防歯科／埼玉県川越市（WordPress）</p>
+
+  <p class="lead">埼玉県川越市の架空の歯科クリニック「そよつき歯科クリニック」のサイトです。白とミントを基調にした清潔感のあるデザインで、画像は使わずインラインSVGで構成しています。医療広告ガイドラインに配慮し、効果の断定や最上級表現を避けた文案にしています。</p>
+  <div class="note">このページは、WordPress版サイトの各ページ本文へのリンク集です。トップページはWordPressテーマのテンプレート（front-page.php）で実装しているため、ここでは固定ページ・投稿サンプルの本文を直接ご覧いただけます。</div>
+  <h2>ページ一覧</h2>
+  <div class="pages">
+    <a href="content/home.html"><span class="t">トップ</span><span class="go">開く →</span></a>
+    <a href="content/about.html"><span class="t">当院について</span><span class="go">開く →</span></a>
+    <a href="content/medical.html"><span class="t">診療案内</span><span class="go">開く →</span></a>
+    <a href="content/first.html"><span class="t">初めての方へ</span><span class="go">開く →</span></a>
+    <a href="content/price.html"><span class="t">料金案内</span><span class="go">開く →</span></a>
+    <a href="content/staff.html"><span class="t">院長・スタッフ</span><span class="go">開く →</span></a>
+    <a href="content/access.html"><span class="t">アクセス・予約</span><span class="go">開く →</span></a>
+    <a href="content/news.html"><span class="t">お知らせ</span><span class="go">開く →</span></a>
+    <a href="content/news-sample-1.html"><span class="t">お知らせサンプル 1</span><span class="go">開く →</span></a>
+    <a href="content/news-sample-2.html"><span class="t">お知らせサンプル 2</span><span class="go">開く →</span></a>
+  </div>
+  <footer>
+    ※このサイトはポートフォリオ掲載用の架空サイトです。会社・人物・事例・価格はすべて架空のものです。<br>
+    <a href="../../index.html">← ポートフォリオに戻る</a>
+  </footer>
+</div>
+</body>
+</html>

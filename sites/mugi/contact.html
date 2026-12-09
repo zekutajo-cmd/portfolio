@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お問い合わせ｜ベーカリーカフェ 麦の実</title>
+<meta name="description" content="ベーカリーカフェ 麦の実へのお問い合わせ。ご予約・ご質問はこちらのフォームからお送りください。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-name">ベーカリーカフェ 麦の実</span><br>
+      <span class="brand-sub">MUGI NO MI Bakery &amp; Café</span>
+    </a>
+    <nav class="gnav">
+      <a href="index.html">トップ</a>
+      <a href="menu.html">メニュー</a>
+      <a href="kodawari.html">こだわり</a>
+      <a href="access.html">店舗情報・アクセス</a>
+      <a href="news.html">お知らせ</a>
+      <a href="contact.html" class="current">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-head">
+  <p class="en">CONTACT</p>
+  <h1>お問い合わせ</h1>
+</div>
+
+<section>
+  <div class="wrap">
+    <p class="lead center" style="margin-bottom:44px;">ご予約・ご質問はこちらのフォームからお送りください。2営業日以内に返信いたします。</p>
+
+    <form class="contact-form" action="#" method="post">
+      <div class="field">
+        <label for="name">お名前<span class="req">必須</span></label>
+        <input type="text" id="name" name="name" required placeholder="例：山田 花子">
+      </div>
+      <div class="field">
+        <label for="email">メールアドレス<span class="req">必須</span></label>
+        <input type="email" id="email" name="email" required placeholder="例：example@mail.jp">
+      </div>
+      <div class="field">
+        <label for="tel">電話番号<span class="opt">任意</span></label>
+        <input type="tel" id="tel" name="tel">
+      </div>
+      <div class="field">
+        <label for="type">お問い合わせ種別</label>
+        <select id="type" name="type">
+          <option>ご予約</option>
+          <option>商品について</option>
+          <option>その他</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="message">お問い合わせ内容<span class="req">必須</span></label>
+        <textarea id="message" name="message" required placeholder="お問い合わせ内容をご記入ください"></textarea>
+      </div>
+      <div class="submit">
+        <button type="submit" class="btn terra" style="border:none;cursor:pointer;">送信する</button>
+      </div>
+    </form>
+    <p class="form-note">お送りいただいた個人情報は、返信の目的以外には使用しません。<br>※このフォームはポートフォリオ掲載用のデモです。送信しても実際には送信されません。</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="f-name">ベーカリーカフェ 麦の実</p>
+        <p class="f-sub">MUGI NO MI Bakery &amp; Café</p>
+        <p>毎朝焼きたて、北海道小麦のパンと自家焙煎コーヒー<br>営業時間 8:00〜18:00／定休日 火曜日・第3水曜日</p>
+      </div>
+      <div class="footer-col">
+        <h4>MENU</h4>
+        <ul>
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="menu.html">メニュー</a></li>
+          <li><a href="kodawari.html">こだわり</a></li>
+          <li><a href="access.html">店舗情報・アクセス</a></li>
+          <li><a href="news.html">お知らせ</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>SHOP</h4>
+        <ul>
+          <li>〒060-0000 札幌市中央区大通西○丁目○-○</li>
+          <li>メール：info@muginomi.example.jp</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 MUGI NO MI Bakery &amp; Café<br>
+      Produced by MOGI
+    </div>
+    <p class="footer-note">※このサイトはポートフォリオ掲載用の架空サイトです。店舗・住所・電話番号はすべて架空のものです。</p>
+  </div>
+</footer>
+
+</body>
+</html>

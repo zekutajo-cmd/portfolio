@@ -1,0 +1,136 @@
+/* THALASSA — VOGUE GREECE grammar
+   Palette: white 70 / blue #0D5EAF 25 / deep blue #08457F 5 */
+:root{
+  --blue:#0D5EAF;
+  --deep:#08457F;
+  --ink:#222222;
+  --gray:#7a7a7a;
+  --line:#d8e2ec;
+  --serif:"EB Garamond","Noto Sans JP",serif;
+  --sans:"Noto Sans JP",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.8;font-weight:300}
+img{display:block;max-width:100%}
+a{color:inherit}
+
+/* ---------- Masthead ---------- */
+.masthead{max-width:1440px;margin:0 auto;padding:34px 60px 0}
+.masthead-logo{font-family:var(--serif);font-weight:600;text-align:center;color:var(--blue);
+  font-size:clamp(44px,6vw,84px);letter-spacing:.1em;line-height:1.1}
+.masthead-bar{display:flex;justify-content:space-between;align-items:center;
+  border-top:1px solid var(--blue);margin-top:22px;padding:12px 0 0}
+.masthead-nav{display:flex;gap:10px;margin:0 auto;transform:translateX(46px)}
+.masthead-nav a{text-decoration:none;font-size:11.5px;letter-spacing:.22em;color:var(--ink)}
+.masthead-nav a:hover{color:var(--blue)}
+.masthead-nav span{color:var(--gray);font-size:11.5px}
+.masthead-issue{font-family:var(--serif);font-size:12.5px;color:var(--blue);letter-spacing:.08em}
+
+/* ---------- Hero ---------- */
+.hero{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:70px;
+  padding:56px 60px 0;position:relative}
+.hero-vertical{position:absolute;left:16px;top:120px;writing-mode:vertical-rl;
+  transform:rotate(180deg);font-size:10.5px;letter-spacing:.42em;color:var(--blue)}
+.hero-photo img{width:100%;height:auto;aspect-ratio:760/900;object-fit:cover;
+  border-radius:380px 380px 0 0}
+.hero-photo figcaption{text-align:center;font-size:11px;letter-spacing:.34em;
+  color:var(--blue);padding-top:18px}
+.hero-text{display:flex;flex-direction:column;justify-content:center;padding-bottom:70px}
+.hero-kicker{font-size:11.5px;letter-spacing:.4em;color:var(--blue);margin-bottom:26px}
+.hero-title{font-family:var(--serif);font-weight:600;color:var(--deep);
+  font-size:clamp(42px,4.4vw,64px);line-height:1.14;margin-bottom:28px}
+.hero-copy{font-size:21px;font-weight:500;letter-spacing:.06em;margin-bottom:30px}
+.hero-rule{width:52px;height:2px;background:var(--blue);margin-bottom:26px}
+.hero-body{font-family:var(--serif);font-size:16.5px;color:#555;max-width:24em;line-height:1.7}
+
+/* ---------- Section heads ---------- */
+.section-head{text-align:center;padding:96px 60px 44px}
+.section-head h3{font-family:var(--serif);font-weight:600;color:var(--deep);
+  font-size:clamp(34px,3.6vw,50px);line-height:1.2}
+.section-jp{font-size:13px;letter-spacing:.3em;color:var(--ink);padding-top:6px}
+.section-rule{display:block;width:46px;height:2px;background:var(--blue);margin:16px auto 0}
+
+/* ---------- Suites ---------- */
+.suites{max-width:1440px;margin:0 auto;padding:0 60px}
+.suite-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;align-items:start}
+.suite-card{border:1px solid var(--blue);padding:22px 22px 28px;background:#fff}
+.suite-card.offset-1{margin-top:56px}
+.suite-card.offset-2{margin-top:112px}
+.suite-card figure{overflow:hidden;border-radius:200px 200px 0 0}
+.suite-card img{width:100%;height:auto;aspect-ratio:4/4.4;object-fit:cover;transition:transform .6s}
+.suite-card:hover img{transform:scale(1.04)}
+.suite-card h4{font-family:var(--serif);font-weight:600;color:var(--deep);font-size:23px;padding:20px 4px 0}
+.suite-jp{font-size:12.5px;color:var(--ink);padding:2px 4px 0}
+.price{color:var(--blue);font-size:15.5px;font-weight:500;padding:8px 4px 0}
+.suite-tag{font-size:10.5px;letter-spacing:.34em;color:var(--blue);padding:10px 4px 0}
+
+/* ---------- The Islands ---------- */
+.islands{max-width:1440px;margin:0 auto;padding:0 60px}
+.timeline{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);
+  border-top:2px solid var(--blue);margin-top:6px}
+.timeline li{text-align:center;padding:26px 10px 0;position:relative}
+.timeline li::before{content:"";position:absolute;top:-8px;left:50%;transform:translateX(-50%);
+  width:14px;height:14px;border-radius:50%;background:var(--blue)}
+.timeline h4{font-family:var(--serif);font-weight:600;color:var(--deep);
+  font-size:21px;letter-spacing:.14em}
+.timeline p{font-size:13px;color:var(--ink);padding-top:4px}
+
+/* ---------- Courtyard ---------- */
+.courtyard{max-width:1440px;margin:0 auto;padding:90px 60px 0}
+.courtyard-photo img{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;
+  border-radius:0 260px 0 0}
+.courtyard-text{text-align:center;font-size:14.5px;color:#444;
+  max-width:44em;margin:30px auto 0;line-height:2}
+
+/* ---------- Reserve band ---------- */
+.band{max-width:1440px;margin:80px auto 0;background:var(--blue);
+  display:flex;justify-content:space-between;align-items:center;padding:34px 60px}
+.band-text{font-family:var(--serif);color:#fff;letter-spacing:.3em;font-size:13px}
+.band-cta{color:#fff;text-decoration:none;border:1.5px solid #fff;
+  font-size:12.5px;letter-spacing:.22em;padding:14px 34px;transition:.3s;white-space:nowrap}
+.band-cta:hover{background:#fff;color:var(--blue)}
+
+/* ---------- Footer ---------- */
+.footer{position:relative;text-align:center;padding:56px 60px 46px;max-width:1440px;margin:0 auto}
+.footer-logo{font-family:var(--serif);font-weight:600;color:var(--blue);
+  font-size:24px;letter-spacing:.22em}
+.footer-nav{font-size:10.5px;letter-spacing:.26em;color:var(--ink);padding-top:8px}
+.footer-copy{font-size:11px;color:var(--gray);padding-top:6px}
+.palette{position:absolute;right:60px;bottom:46px;display:flex;align-items:center;gap:7px}
+.chip{width:17px;height:17px;display:inline-block}
+.chip-white{background:#fff;border:1px solid #bbb}
+.chip-blue{background:var(--blue)}
+.chip-deep{background:var(--deep)}
+.palette-text{font-size:9.5px;color:var(--gray);letter-spacing:.06em;margin-left:6px}
+
+@media (max-width:900px){
+  .masthead,.hero,.suites,.islands,.courtyard{padding-left:24px;padding-right:24px}
+  .hero{grid-template-columns:1fr}
+  .hero-vertical{display:none}
+  .suite-cards{grid-template-columns:1fr}
+  .suite-card.offset-1,.suite-card.offset-2{margin-top:0}
+  .timeline{grid-template-columns:1fr;gap:8px}
+  .band{flex-direction:column;gap:20px;text-align:center}
+  .palette{position:static;justify-content:center;margin-top:24px}
+}
+
+/* ---------- Detail pass ---------- */
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--blue);color:#fff}
+a,button{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+section[id]{scroll-margin-top:24px}
+.masthead-nav a{position:relative}
+.masthead-nav a::after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:1px;background:var(--blue);transition:width .3s}
+.masthead-nav a:hover::after{width:100%}
+.suite-card{transition:transform .45s ease,box-shadow .45s ease}
+.suite-card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(8,69,127,.16)}
+.timeline li{transition:transform .35s ease}
+.timeline li:hover{transform:translateY(-4px)}
+.hero-photo img{transition:filter .5s ease}
+.hero-photo:hover img{filter:brightness(1.04)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}

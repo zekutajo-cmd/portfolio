@@ -1,0 +1,282 @@
+var WORK_DETAILS = [
+  {
+    cat: "WEB SITE — WordPress",
+    title: "ノエルマーケット2026",
+    lead: "札幌の架空クリスマスイベント「ノエルマーケット2026」の特設サイトです。2026年12月10日〜25日に開催されるイベントを想定し、来場者が開催情報・出店・スケジュールを迷わず確認できる構成にしました。職業訓練のWordPress課題として、デザインカンプから構築までを一貫して制作しています。",
+    points: [
+      "下のリンクから、全7ページを実際に開いて見られます",
+      "全7ページ構成：トップ／イベントについて／出店・メニュー／スケジュール／お知らせ／アクセス／お問い合わせ",
+      "配色は深緑・ゴールド・赤・アイボリーで統一し、見出しに Noto Serif JP、本文に Noto Sans JP を使用",
+      "数字で伝える情報帯（32店舗・10万球のイルミネーション・12mのツリー・16日間）でイベントの規模感を表現",
+      "カンプの装飾をWordPressの標準ブロックで再現し、写真はカンプからの切り出しで質感を統一"
+    ],
+    spec: [
+      ["制作種別", "学校課題（WordPress構築）"],
+      ["ページ数", "全7ページ"],
+      ["テーマ", "Twenty Twenty-Five"],
+      ["配色", "深緑 #1E4634 ／ ゴールド #C9A227 ／ 赤 #A31621 ／ アイボリー #FBF7EF"],
+      ["使用ツール", "WordPress ／ Figma ／ Illustrator ／ Photoshop"]
+    ]
+  },
+  {
+    cat: "WEB SITE — WordPress",
+    title: "ベーカリーカフェ 麦の実",
+    lead: "架空のカフェ・ベーカリー「麦の実」の店舗サイトです。焼きたてのパンの温かみが伝わるよう、クリーム色と茶色を基調に、落ち着いた配色でまとめました。店舗サイトに必要な情報と、日々のお知らせ更新のしやすさを両立した構成です。",
+    points: [
+      "下のリンクから、全ページを実際に開いて見られます",
+      "固定ページ5ページ＋お知らせ4件の店舗サイト構成",
+      "メニューとお知らせは、運用で更新しやすい形に整理",
+      "配色はクリーム #FAF5EC、ブラウン #7A4E21、テラコッタ #C2692E の3色で統一",
+      "ノエルマーケット2026に続く、WordPress課題の2作目"
+    ],
+    spec: [
+      ["制作種別", "学校課題（WordPress構築）"],
+      ["構成", "固定ページ5 ＋ お知らせ4件"],
+      ["配色", "#FAF5EC ／ #7A4E21 ／ #C2692E"],
+      ["使用ツール", "WordPress ／ Figma ／ Photoshop"]
+    ]
+  },
+  {
+    cat: "WEB SITE — Portfolio",
+    title: "MOGI ポートフォリオサイト",
+    lead: "このサイトです。Webデザイナー MOGI のポートフォリオとして、2027年のキーカラー「Aqua Splash」を通し色に設計しました。余白と波のモチーフで、静かで伝わるデザインという制作姿勢そのものを表現しています。",
+    points: [
+      "キーカラーは PANTONE 14-4812 Aqua Splash（#85CED1）、文字色は濃ティールで統一",
+      "About／Works／Skills／Services／Contact の1ページ構成で、制作実績はクリックで詳細表示",
+      "スマートフォンでも崩れないレスポンシブ対応",
+      "WordPress版も同じデザイン言語で構築中"
+    ],
+    spec: [
+      ["制作種別", "自主制作"],
+      ["構成", "1ページ（About／Works／Skills／Services／Contact）"],
+      ["キーカラー", "Aqua Splash #85CED1"],
+      ["使用ツール", "HTML ／ CSS ／ JavaScript ／ VS Code"]
+    ]
+  },
+  {
+    cat: "WEB SITE — Design Practice",
+    title: "架空企業サイト シリーズ",
+    lead: "業種の異なる架空企業のサイトを8件制作したシリーズです。WordPressのカスタムテーマ開発4件と、HTML／CSSの静的コーディング4件で構成しています。すべて自主制作のコンセプトデザインで、各サイトのフッターに架空サイトである旨を明記しています。",
+    points: [
+      "全8件すべて、下のリンクから実際に開けます",
+      "WordPress 4件：木澄舎工務店／そよつき歯科クリニック／MELLOW NEST CAFE／蒼嶺精密工業（カスタム投稿タイプやカテゴリ運用まで実装）",
+      "HTML／CSS 4件：LUMÉVE hair／結律税理士事務所／KURASHI NOTE／AXOLIA",
+      "画像はすべてオリジナル生成またはCSS／SVG表現。著作権のある写真は使っていません",
+      "業種ごとに情報設計・配色・タイポグラフィの考え方を変えて設計"
+    ],
+    spec: [
+      ["制作種別", "自主制作（コンセプトデザイン）"],
+      ["件数", "全8件（WordPress 4件 ＋ HTML／CSS 4件）"],
+      ["使用ツール", "WordPress ／ HTML ／ CSS ／ JavaScript ／ Figma ／ Illustrator ／ Photoshop"]
+    ]
+  },
+  {
+    cat: "GRAPHIC — Banner",
+    title: "バナーデザイン 10点",
+    lead: "告知・キャンペーン用のバナーを10点制作したギャラリーです。サイズや掲載媒体が変わっても印象がぶれないよう、色・タイポグラフィ・余白のルールをそろえて展開しています。",
+    points: [
+      "全10点を同一のデザインルールで統一",
+      "媒体ごとにサイズ展開しても視認性が落ちない構成",
+      "上のギャラリーで10点すべてを表示（ブランド・サイズ・コピーを併記）"
+    ],
+    spec: [
+      ["制作種別", "自主制作"],
+      ["点数", "全10点"],
+      ["使用ツール", "Illustrator ／ Photoshop"]
+    ]
+  },
+  {
+    cat: "GRAPHIC — Branding",
+    title: "名刺デザイン",
+    lead: "名刺デザイン2種です。1つは架空のクリエイティブスタジオ「HANA CREATIVE STUDIO」の名刺で、水彩の花のアートを全面に使った両面デザイン（表面：氏名・連絡先／裏面：ロゴ）。もう1つは、MOGI自身の名刺です。どちらも「絵が余白に溶けていく」構図が共通のデザイン言語になっています。",
+    points: [
+      "HANA CREATIVE STUDIO名刺：表面は情報面、裏面はロゴ面の両面構成",
+      "MOGI名刺：水彩の花と波のアートに、名前と肩書きを明朝で配置",
+      "押し花風のモチーフで、輪郭のはっきりした花は使わない方針"
+    ],
+    spec: [
+      ["制作種別", "自主制作"],
+      ["点数", "2種（両面デザイン含む）"],
+      ["使用ツール", "Illustrator"]
+    ]
+  },
+  {
+    cat: "WEB SITE — Design Practice",
+    title: "世界の国サイト シリーズ",
+    lead: "7か国をテーマに、各国の文化や産業から架空の企業・店舗サイトを企画・制作したシリーズです。国ごとに、その土地らしい産業を1つ選び、配色・写真・タイポグラフィの世界観を丸ごと変えて設計しました。全7件すべて、下のリンクから実際に開けます。",
+    points: [
+      "イタリア：シチリアのオリーブオイル専門店「OLIO VERDE」",
+      "フランス：パリのパティスリー「MAISON LUMIÈRE」",
+      "ドイツ：ベルリンの精密時計工房「VEKTOR PRÄZISION」",
+      "ギリシャ：サントリーニの小規模ホテル「THALASSA」",
+      "フィンランド：湖畔のサウナコテージ「PUU & LÖYLY」",
+      "ブラジル：スペシャルティコーヒー「CAFÉ SOLAR」",
+      "パレスチナ：ベツレヘムのオリーブウッド工芸「BETHLEHEM CRAFT」",
+      "画像はすべてオリジナル生成。著作権のある写真は使っていません"
+    ],
+    spec: [
+      ["制作種別", "自主制作（コンセプトデザイン）"],
+      ["件数", "全7件"],
+      ["使用ツール", "HTML ／ CSS ／ Illustrator ／ Photoshop"]
+    ]
+  }
+];
+
+var WORK_GALLERY = {
+  4: { cols: 2, items: [
+    ["img/banners/banner-01-kisumisha.png", "01 木澄舎工務店（1200×628）「木のぬくもりを、暮らしの真ん中に。」"],
+    ["img/banners/banner-02-soyotsuki.png", "02 そよつき歯科クリニック（1080×1080）「未来の笑顔は、今日のケアから。」"],
+    ["img/banners/banner-03-mellownest.png", "03 MELLOW NEST CAFE（1080×1080）「ひとくちで、春になる。」"],
+    ["img/banners/banner-04-sourei.png", "04 蒼嶺精密工業（1200×628）「その技術が、未来をつくる。」"],
+    ["img/banners/banner-05-lumeve.png", "05 LUMÉVE hair（1080×1350）「髪が変わる。私が変わる。」"],
+    ["img/banners/banner-06-foldform.png", "06 FOLD & FORM（300×250）FINAL SALE"],
+    ["img/banners/banner-07-kazenagi.png", "07 風凪旅日和（1200×628）「何もしない、という贅沢。」"],
+    ["img/banners/banner-08-cacaolune.png", "08 CACAO LUNE（1080×1080）「大切な人へ、甘い余韻を。」"],
+    ["img/banners/banner-09-axolia.png", "09 AXOLIA（728×90）「その単純作業、まだ手作業ですか？」"],
+    ["img/banners/banner-10-yohaku.png", "10 余白文化美術館（1080×1920）「境界線の、その先へ。」"]
+  ]},
+  5: { cols: 1, items: [
+    ["img/card/hana-front.webp", "HANA CREATIVE STUDIO 名刺 — 表面（氏名・連絡先）"],
+    ["img/card/hana-back.webp", "HANA CREATIVE STUDIO 名刺 — 裏面（ロゴ）"],
+    ["img/card/mogi-card.jpg", "MOGI 名刺 — 水彩デザイン"]
+  ]}
+};
+
+var WORK_LINKS = {
+  0: [
+    ["ノエルマーケット2026（全7ページ）", "トップ／イベントについて／出店・メニュー／スケジュール／お知らせ／アクセス／お問い合わせ", "sites/noel/index.html"]
+  ],
+  1: [
+    ["ベーカリーカフェ 麦の実（全6ページ）", "トップ／メニュー／こだわり／アクセス／お知らせ／お問い合わせ", "sites/mugi/index.html"]
+  ],
+  3: [
+    ["木澄舎工務店", "注文住宅・リノベーション／長野県松本市（WordPress）", "sites/kisumisha/index.html"],
+    ["そよつき歯科クリニック", "一般・小児・予防歯科／埼玉県川越市（WordPress）", "sites/soyotsuki/index.html"],
+    ["MELLOW NEST CAFE", "自家焙煎コーヒー・焼き菓子／岡山県倉敷市（WordPress）", "sites/mellownest/index.html"],
+    ["蒼嶺精密工業", "CNC加工・精密金属部品／静岡県浜松市（WordPress）", "sites/sourei/index.html"],
+    ["LUMÉVE hair", "ヘアサロン／兵庫県神戸市（HTML／CSS・6ページ）", "sites/lumeve/index.html"],
+    ["結律税理士事務所", "税務顧問・創業支援／福岡県久留米市（HTML／CSS・6ページ）", "sites/yuiritsu/index.html"],
+    ["KURASHI NOTE", "中古住宅購入＋リノベーション／宮城県仙台市（HTML／CSS・6ページ）", "sites/kurashinote/index.html"],
+    ["AXOLIA", "AI導入支援・DXコンサルティング／東京都（HTML／CSS・7ページ）", "sites/axolia/index.html"]
+  ],
+  6: [
+    ["イタリア — OLIO VERDE", "シチリアのオリーブオイル専門店", "sites/flags/italy/index.html"],
+    ["フランス — MAISON LUMIÈRE", "パリのパティスリー", "sites/flags/france/index.html"],
+    ["ドイツ — VEKTOR PRÄZISION", "ベルリンの精密時計工房", "sites/flags/germany/index.html"],
+    ["ギリシャ — THALASSA", "サントリーニの小規模ホテル", "sites/flags/greece/index.html"],
+    ["フィンランド — PUU & LÖYLY", "湖畔のサウナコテージ", "sites/flags/finland/index.html"],
+    ["ブラジル — CAFÉ SOLAR", "スペシャルティコーヒー", "sites/flags/brazil/index.html"],
+    ["パレスチナ — BETHLEHEM CRAFT", "ベツレヘムのオリーブウッド工芸", "sites/flags/palestine/index.html"]
+  ]
+};
+
+(function(){
+  var overlay = document.getElementById('workModal');
+  var visual  = document.getElementById('mVisual');
+  var closeBtn = document.getElementById('mClose');
+  var cards = document.querySelectorAll('.works-grid .card');
+
+  cards.forEach(function(card, i){
+    var hint = document.createElement('div');
+    hint.className = 'more';
+    hint.textContent = '詳しく見る';
+    card.querySelector('.body').appendChild(hint);
+
+    card.addEventListener('click', function(){
+      var d = WORK_DETAILS[i];
+      if(!d) return;
+      var svg = card.querySelector('.thumb svg');
+      visual.querySelectorAll('svg').forEach(function(s){ s.remove(); });
+      if(svg) visual.insertBefore(svg.cloneNode(true), closeBtn);
+      document.getElementById('mCat').textContent = d.cat;
+      document.getElementById('mTitle').textContent = d.title;
+      document.getElementById('mLead').textContent = d.lead;
+      var ul = document.getElementById('mPoints');
+      ul.innerHTML = '';
+      d.points.forEach(function(p){
+        var li = document.createElement('li');
+        li.textContent = p;
+        ul.appendChild(li);
+      });
+      var dl = document.getElementById('mSpec');
+      dl.innerHTML = '';
+      d.spec.forEach(function(pair){
+        var row = document.createElement('div');
+        row.className = 'row';
+        var dt = document.createElement('dt');
+        dt.textContent = pair[0];
+        var dd = document.createElement('dd');
+        dd.textContent = pair[1];
+        row.appendChild(dt); row.appendChild(dd);
+        dl.appendChild(row);
+      });
+      var gal = document.getElementById('mGallery');
+      var galHead = document.getElementById('mGalleryHead');
+      gal.innerHTML = '';
+      var g = WORK_GALLERY[i];
+      if(g){
+        galHead.style.display = '';
+        gal.className = 'm-gallery' + (g.cols === 2 ? ' cols2' : '');
+        g.items.forEach(function(item){
+          var fig = document.createElement('figure');
+          var img = document.createElement('img');
+          img.src = item[0];
+          img.alt = item[1];
+          img.loading = 'lazy';
+          var cap = document.createElement('figcaption');
+          cap.textContent = item[1];
+          fig.appendChild(img); fig.appendChild(cap);
+          gal.appendChild(fig);
+        });
+      } else {
+        galHead.style.display = 'none';
+      }
+      var linksBox = document.getElementById('mLinks');
+      var linksHead = document.getElementById('mLinksHead');
+      linksBox.innerHTML = '';
+      var links = WORK_LINKS[i];
+      if(links){
+        linksHead.style.display = '';
+        links.forEach(function(l){
+          var el;
+          if(l[2]){
+            el = document.createElement('a');
+            el.href = l[2];
+            el.target = '_blank';
+            el.rel = 'noopener';
+          } else {
+            el = document.createElement('div');
+            el.className = 'nolink';
+          }
+          var left = document.createElement('div');
+          var t = document.createElement('div');
+          t.className = 't';
+          t.textContent = l[0];
+          var dsc = document.createElement('div');
+          dsc.className = 'd';
+          dsc.textContent = l[1];
+          left.appendChild(t); left.appendChild(dsc);
+          el.appendChild(left);
+          var badge = document.createElement('span');
+          if(l[2]){ badge.className = 'go'; badge.textContent = '開く →'; }
+          else { badge.className = 'wp'; badge.textContent = 'WordPress版'; }
+          el.appendChild(badge);
+          linksBox.appendChild(el);
+        });
+      } else {
+        linksHead.style.display = 'none';
+      }
+      overlay.querySelector('.modal').scrollTop = 0;
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  function closeModal(){
+    overlay.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  closeBtn.addEventListener('click', function(e){ e.stopPropagation(); closeModal(); });
+  overlay.addEventListener('click', function(e){ if(e.target === overlay) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+})();

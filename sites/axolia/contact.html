@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お問い合わせ｜AXOLIA（アクソリア）</title>
+<meta name="description" content="AXOLIAへのお問い合わせフォーム。AI導入・DXに関するご相談は初回無料です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bg-glow"></div>
+<div class="bg-grid"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="AXOLIA トップページ">
+      <span class="logo-mark">A</span>
+      <span class="logo-text">AXOLIA<small>AXOLIA INC.</small></span>
+    </a>
+    <button class="hamburger" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="global-nav" aria-label="グローバルナビゲーション">
+      <a href="about.html">ABOUT</a>
+      <a href="service.html">SERVICE</a>
+      <a href="solution.html">SOLUTION</a>
+      <a href="case.html">CASE STUDY</a>
+      <a href="technology.html">TECHNOLOGY</a>
+      <a href="contact.html" class="nav-cta">CONTACT</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">HOME</a> ／ CONTACT</p>
+      <h1>CONTACT<span class="jp">お問い合わせ — 初回相談は無料です</span></h1>
+      <p>AI導入・DXに関するご相談、サービス内容のご質問など、お気軽にお問い合わせください。通常2営業日以内に担当者よりご連絡します。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split" style="align-items:start">
+      <div class="reveal">
+        <p class="eyebrow">Before You Contact</p>
+        <h2 class="section-title" style="font-size:1.7rem">こんな段階のご相談でも<br>歓迎です</h2>
+        <ul class="check-list">
+          <li><span>AIで何ができるのか、まず全体像を知りたい</span></li>
+          <li><span>課題はあるが、どこから手をつけるべきか分からない</span></li>
+          <li><span>他社で導入したツールが定着せず困っている</span></li>
+          <li><span>予算感や進め方の目安を知りたい</span></li>
+        </ul>
+        <div class="visual-box" style="margin-top:34px">
+          <p class="eyebrow">Direct</p>
+          <h3 style="font-size:1.15rem;margin-bottom:10px">お電話でのご相談</h3>
+          <p class="note">※このサイトは架空サイトのため、実際にお電話いただいてもつながりません。</p>
+        </div>
+      </div>
+
+      <div class="form-wrap reveal d1">
+        <form id="contact-form" novalidate>
+          <div class="form-grid">
+            <div class="form-item">
+              <label for="company">会社名<span class="req">必須</span></label>
+              <input type="text" id="company" name="company" placeholder="例：株式会社サンプル" required>
+            </div>
+            <div class="form-item">
+              <label for="name">お名前<span class="req">必須</span></label>
+              <input type="text" id="name" name="name" placeholder="例：山田 太郎" required>
+            </div>
+            <div class="form-item">
+              <label for="email">メールアドレス<span class="req">必須</span></label>
+              <input type="email" id="email" name="email" placeholder="例：t.yamada@example.co.jp" required>
+            </div>
+            <div class="form-item">
+              <label for="tel">電話番号</label>
+              <input type="tel" id="tel" name="tel">
+            </div>
+            <div class="form-item full">
+              <label for="topic">お問い合わせ種別<span class="req">必須</span></label>
+              <select id="topic" name="topic" required>
+                <option value="">選択してください</option>
+                <option>AI導入支援について</option>
+                <option>業務自動化について</option>
+                <option>DXコンサルティングについて</option>
+                <option>データ活用基盤について</option>
+                <option>料金・進め方について</option>
+                <option>その他</option>
+              </select>
+            </div>
+            <div class="form-item full">
+              <label for="message">お問い合わせ内容<span class="req">必須</span></label>
+              <textarea id="message" name="message" placeholder="現在の課題やご相談内容をご記入ください。箇条書きでも構いません。" required></textarea>
+            </div>
+          </div>
+          <p class="note" style="margin-top:18px">ご入力いただいた個人情報は、お問い合わせへの回答目的以外には使用しません。（本フォームはデモ用で、実際には送信されません）</p>
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary btn-submit">送信する <span class="arrow">→</span></button>
+          </div>
+          <div class="form-success" id="form-success" role="status">
+            <div class="ok-mark">✓</div>
+            <h3 style="margin-bottom:8px">送信が完了しました</h3>
+            <p>お問い合わせいただきありがとうございます。<br>通常2営業日以内に、担当者よりご連絡いたします。<br><span style="font-size:.82rem">※これはポートフォリオ用デモの表示です。実際の送信は行われていません。</span></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ teaser -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 class="section-title">よくあるご質問</h2>
+      </div>
+      <div class="card-grid cols-3">
+        <article class="glass-card reveal">
+          <h3 style="font-size:1.05rem">相談だけでも大丈夫ですか？</h3>
+          <p>はい。初回相談は無料で、相談後に必ず契約をお願いすることはありません。進め方と概算をお伝えし、ご検討いただく形で構いません。</p>
+        </article>
+        <article class="glass-card reveal d1">
+          <h3 style="font-size:1.05rem">小さな会社でも依頼できますか？</h3>
+          <p>従業員数十名規模のお客様が中心です。小さく始める進め方を基本としており、規模に合わせた現実的なご提案をします。</p>
+        </article>
+        <article class="glass-card reveal d2">
+          <h3 style="font-size:1.05rem">オンラインでの打ち合わせは可能ですか？</h3>
+          <p>可能です。初回相談からオンラインで対応しており、必要に応じて現地訪問も行います（対応エリアはご相談ください）。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">A</span>
+          <span class="logo-text">AXOLIA<small>AXOLIA INC.</small></span>
+        </a>
+        <p>AI導入支援とDXコンサルティングを通じて、中小〜中堅企業の「現場で使える変革」を支援するIT企業です。</p>
+      </div>
+      <div class="footer-col">
+        <h4>SITEMAP</h4>
+        <ul>
+          <li><a href="about.html">会社概要</a></li>
+          <li><a href="service.html">サービス</a></li>
+          <li><a href="solution.html">ソリューション</a></li>
+          <li><a href="case.html">導入事例</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>SERVICE</h4>
+        <ul>
+          <li><a href="service.html">AI導入支援</a></li>
+          <li><a href="service.html">業務自動化</a></li>
+          <li><a href="service.html">DXコンサルティング</a></li>
+          <li><a href="service.html">データ活用基盤</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>COMPANY</h4>
+        <ul>
+          <li>株式会社AXOLIA</li>
+          <li>東京都渋谷区神宮前0-0-0（架空）</li>
+          <li><a href="technology.html">技術情報</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> AXOLIA Inc. All rights reserved.</p>
+      <p class="fiction">※このサイトはポートフォリオ掲載用の架空サイトです。登場する企業・数値はすべて架空のものです。</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

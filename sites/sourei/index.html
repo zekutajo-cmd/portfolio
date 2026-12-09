@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>蒼嶺精密工業｜ページ一覧（WordPress版）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F2F4F6; --main:#101D30; --accent:#477EAA; --text:#26313B; --card:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--text);font-family:"Noto Sans JP",sans-serif;line-height:1.9;font-size:15px;}
+  .wrap{max-width:880px;margin:0 auto;padding:56px 24px 72px;}
+  .kicker{font-size:11px;letter-spacing:.28em;color:var(--accent);margin-bottom:14px;}
+  h1{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:32px;letter-spacing:.06em;color:var(--main);line-height:1.4;}
+  .sub{margin-top:8px;font-size:13px;letter-spacing:.08em;opacity:.75;}
+  .hero{margin:34px 0 6px;border-radius:8px;overflow:hidden;}
+  .hero img{display:block;width:100%;height:auto;}
+  .lead{margin-top:26px;}
+  .note{margin-top:20px;background:var(--card);border:1px solid #C9D3DC;border-radius:8px;padding:16px 20px;font-size:13px;line-height:1.8;}
+  h2{margin:44px 0 18px;font-size:13px;letter-spacing:.24em;color:var(--main);border-bottom:2px solid var(--accent);padding-bottom:10px;}
+  .pages{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  @media(max-width:620px){ .pages{grid-template-columns:1fr;} h1{font-size:26px;} }
+  .pages a{
+    display:flex;justify-content:space-between;align-items:center;gap:12px;
+    background:var(--card);border:1px solid #C9D3DC;border-radius:8px;
+    padding:16px 20px;text-decoration:none;color:var(--text);transition:border-color .2s, transform .2s;
+  }
+  .pages a:hover{border-color:var(--accent);transform:translateY(-2px);}
+  .pages .t{font-weight:500;letter-spacing:.04em;}
+  .pages .go{font-size:11px;letter-spacing:.16em;color:var(--accent);flex:none;}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid #C9D3DC;font-size:12px;opacity:.75;line-height:1.9;}
+  footer a{color:var(--main);}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">PORTFOLIO — WORDPRESS</div>
+  <h1>蒼嶺精密工業</h1>
+  <p class="sub">CNC加工・精密金属部品／静岡県浜松市（WordPress）</p>
+
+  <p class="lead">静岡県浜松市の架空の精密金属加工会社「蒼嶺精密工業」のサイトです。ダークネイビーの直線基調の工業デザインで、写真素材を使わずCSSとSVGで表現しています。WordPressのカスタムテーマとして、カスタム投稿タイプ「設備紹介」とスペック表まで実装しています。</p>
+  <div class="note">このページは、WordPress版サイトの各ページ本文へのリンク集です。トップページはWordPressテーマのテンプレート（front-page.php）で実装しているため、ここでは固定ページ・投稿サンプルの本文を直接ご覧いただけます。</div>
+  <h2>ページ一覧</h2>
+  <div class="pages">
+    <a href="content/business.html"><span class="t">事業内容</span><span class="go">開く →</span></a>
+    <a href="content/quality.html"><span class="t">品質への取り組み</span><span class="go">開く →</span></a>
+    <a href="content/company.html"><span class="t">会社概要</span><span class="go">開く →</span></a>
+    <a href="content/recruit.html"><span class="t">採用情報</span><span class="go">開く →</span></a>
+    <a href="content/contact.html"><span class="t">お問い合わせ</span><span class="go">開く →</span></a>
+    <a href="content/equipment-sample-1.html"><span class="t">設備紹介サンプル 1</span><span class="go">開く →</span></a>
+    <a href="content/equipment-sample-2.html"><span class="t">設備紹介サンプル 2</span><span class="go">開く →</span></a>
+    <a href="content/equipment-sample-3.html"><span class="t">設備紹介サンプル 3</span><span class="go">開く →</span></a>
+  </div>
+  <footer>
+    ※このサイトはポートフォリオ掲載用の架空サイトです。会社・人物・事例・価格はすべて架空のものです。<br>
+    <a href="../../index.html">← ポートフォリオに戻る</a>
+  </footer>
+</div>
+</body>
+</html>
