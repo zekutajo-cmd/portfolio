@@ -39,6 +39,16 @@ a{color:inherit}
 .hero-copy{color:var(--navy);font-size:16px;letter-spacing:.14em}
 .hero-copy::before{content:"★ ";color:var(--red)}
 
+/* ---------- Mascot ---------- */
+.mascot{display:flex;align-items:center;gap:24px;margin-top:36px;
+  background:var(--pale);padding:20px 28px;max-width:560px}
+.mascot-img{width:120px;height:120px;object-fit:contain;flex:none;
+  background:#fff;border-radius:10px}
+.mascot-name{font-family:var(--serif);font-weight:600;color:var(--navy);
+  font-size:17px;letter-spacing:.06em;line-height:1.5}
+.mascot-name::before{content:"★ ";color:var(--red)}
+.mascot-copy{font-size:14px;color:var(--ink);padding-top:4px;line-height:1.7}
+
 /* ---------- Photo blocks ---------- */
 .block{max-width:1140px;margin:0 auto;padding:110px 60px 0}
 .block-photo img{width:100%;height:auto;aspect-ratio:21/10;object-fit:cover}
@@ -83,6 +93,10 @@ a{color:inherit}
   .order-btn{margin-left:0}
   .field select{width:100%;font-size:15px}
   .palette{position:static;justify-content:center;margin-top:24px}
+  .mascot{gap:16px;padding:16px 18px;margin-top:28px}
+  .mascot-img{width:88px;height:88px}
+  .mascot-name{font-size:15px}
+  .mascot-copy{font-size:13px}
 }
 
 /* ---------- Detail pass ---------- */
