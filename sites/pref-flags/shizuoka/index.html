@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SURUGA TEAHOUSE — 駿河茶寮</title>
+<meta name="description" content="富士の裾野で、湯気の立つ一杯を。静岡の架空茶舗「駿河茶寮」。富士山麓の茶園で摘んだ茶葉から、深蒸し茶・ほうじ茶・和紅茶を直売。茶寮併設。駿河茶セット ¥3,200〜。">
+<link rel="icon" href="data:image/svg+xml,<svg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'><rect%20width='64'%20height='64'%20fill='%23005C9E'/><text%20x='32'%20y='43'%20font-family='Georgia,serif'%20font-size='32'%20fill='%23ffffff'%20text-anchor='middle'>S</text></svg>">
+<meta name="theme-color" content="#005C9E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SURUGA TEAHOUSE — 駿河茶寮">
+<meta property="og:description" content="富士の裾野で、湯気の立つ一杯を。静岡の架空茶舗「駿河茶寮」。富士山麓の茶園で摘んだ茶葉から、深蒸し茶・ほうじ茶・和紅茶を直売。茶寮併設。駿河茶セット ¥3,200〜。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-row">
+    <h1 class="masthead-logo">SURUGA TEAHOUSE</h1>
+    <span class="masthead-issue">No. 002 — SHIZUOKA</span>
+  </div>
+  <nav class="masthead-nav" aria-label="メインナビゲーション">
+    <a href="#garden">GARDEN</a><span>/</span>
+    <a href="#blend">BLEND</a><span>/</span>
+    <a href="#tearoom">TEA ROOM</a><span>/</span>
+    <a href="#order">ORDER</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <figure class="hero-photo">
+      <img src="assets/hero.jpg" alt="茶畑の丘の向こうに雪をかぶった富士山が見える風景" width="1920" height="1280">
+    </figure>
+    <h2 class="hero-title">富士の裾野で、湯気の立つ一杯を。</h2>
+    <p class="hero-copy">駿河茶寮の深蒸し茶</p>
+  </section>
+
+  <!-- GARDEN -->
+  <section class="block" id="garden">
+    <figure class="block-photo">
+      <img src="assets/garden.jpg" alt="朝露をまとった茶の新芽と茶畑" loading="lazy">
+    </figure>
+    <p class="block-label">GARDEN — 茶園</p>
+    <p class="block-text">富士山の雪解け水と、駿河湾から吹く潮風。春の朝露をまとった新芽は、一芯二葉でていねいに摘み取ります。</p>
+  </section>
+
+  <!-- BLEND -->
+  <section class="block block-right" id="blend">
+    <figure class="block-photo">
+      <img src="assets/blend.jpg" alt="茶工房の木の台に並ぶ茶葉の入った器" loading="lazy">
+    </figure>
+    <p class="block-label">BLEND — 製茶</p>
+    <p class="block-text">摘みたての茶葉はその日のうちに蒸し上げ、火入れで香ばしさを整えます。深蒸し茶、ほうじ茶、和紅茶。産地ごとの個性を、茶師が一杯の味に束ねます。</p>
+  </section>
+
+  <!-- TEA ROOM -->
+  <section class="block block-narrow" id="tearoom">
+    <figure class="block-photo">
+      <img src="assets/tearoom.jpg" alt="窓辺のテーブルに置かれた鉄瓶と緑茶の湯呑み、窓の向こうに茶畑と富士山" loading="lazy">
+    </figure>
+    <p class="block-label">TEA ROOM — 茶寮</p>
+    <p class="block-text">窓の向こうに茶園と富士山を眺めながら、淹れたての一杯をどうぞ。季節のお菓子と一緒に、ゆっくりとお過ごしください。</p>
+  </section>
+
+  <!-- PRICE + ORDER -->
+  <section class="order" id="order">
+    <p class="price">駿河茶セット ¥3,200〜（深蒸し茶・ほうじ茶・和紅茶）</p>
+    <form class="order-bar" action="#order" method="get">
+      <label class="field">
+        <span>SET</span>
+        <select name="set">
+          <option value="standard" selected>駿河茶セット</option>
+          <option value="fukamushi">深蒸し茶詰め合わせ</option>
+          <option value="wakocha">和紅茶セット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>QTY</span>
+        <select name="qty">
+          <option value="1" selected>1セット</option>
+          <option value="2">2セット</option>
+          <option value="3">3セット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>DELIVERY</span>
+        <input type="date" name="delivery" value="2026-12-20" required>
+      </label>
+      <button type="submit" class="order-btn">注文する</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer-logo">SURUGA TEAHOUSE</p>
+  <p class="footer-copy">© 2026 SURUGA TEAHOUSE — 架空の店舗サイトです（デザイン演習）</p>
+  <p class="palette" aria-hidden="true">
+    <span class="chip chip-blue"></span><span class="chip chip-white"></span><span class="chip chip-orange"></span>
+    <span class="palette-text">PALETTE #005C9E / #FFFFFF / #E87A17</span>
+  </p>
+</footer>
+
+</body>
+</html>
