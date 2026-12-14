@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NANATSUBOSHI FARM — 七つ星牧場</title>
+<meta name="description" content="北の大地で、まっすぐな味を。北海道の架空牧場「七つ星牧場」。放牧で育てた牛の生乳から、牛乳・チーズ・バターを直売。牧場カフェ併設。牧場セット ¥3,800〜。">
+<link rel="icon" href="data:image/svg+xml,<svg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'><rect%20width='64'%20height='64'%20fill='%232F304E'/><text%20x='32'%20y='43'%20font-family='Georgia,serif'%20font-size='32'%20fill='%23ffffff'%20text-anchor='middle'>N</text></svg>">
+<meta name="theme-color" content="#2F304E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NANATSUBOSHI FARM — 七つ星牧場">
+<meta property="og:description" content="北の大地で、まっすぐな味を。北海道の架空牧場「七つ星牧場」。放牧で育てた牛の生乳から、牛乳・チーズ・バターを直売。牧場カフェ併設。牧場セット ¥3,800〜。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-row">
+    <h1 class="masthead-logo">NANATSUBOSHI FARM</h1>
+    <span class="masthead-issue">No. 001 — HOKKAIDO</span>
+  </div>
+  <nav class="masthead-nav" aria-label="メインナビゲーション">
+    <a href="#pasture">PASTURE</a><span>/</span>
+    <a href="#cheese">CHEESE</a><span>/</span>
+    <a href="#cafe">CAFE</a><span>/</span>
+    <a href="#order">ORDER</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <figure class="hero-photo">
+      <img src="assets/hero.jpg" alt="緑の丘と赤い屋根の納屋のある牧場風景" width="1920" height="1280">
+    </figure>
+    <h2 class="hero-title">北の大地で、まっすぐな味を。</h2>
+    <p class="hero-copy">七つ星牧場の牛乳とチーズ</p>
+  </section>
+
+  <!-- PASTURE -->
+  <section class="block" id="pasture">
+    <figure class="block-photo">
+      <img src="assets/pasture.jpg" alt="緑の放牧地で草を食むホルスタイン牛" loading="lazy">
+    </figure>
+    <p class="block-label">PASTURE — 放牧</p>
+    <p class="block-text">春から秋まで、牛たちは緑の丘で自由に草を食みます。北の海と空に育まれた風が、まろやかな生乳を育てます。</p>
+  </section>
+
+  <!-- CHEESE -->
+  <section class="block block-right" id="cheese">
+    <figure class="block-photo">
+      <img src="assets/cheese.jpg" alt="チーズ工房の熟成棚に並ぶチーズ" loading="lazy">
+    </figure>
+    <p class="block-label">CHEESE — チーズ工房</p>
+    <p class="block-text">搾りたての生乳を、その日のうちに仕込みます。熟成庫でゆっくり寝かせたチーズは、直売所とオンラインでお届けします。</p>
+  </section>
+
+  <!-- CAFE -->
+  <section class="block block-narrow" id="cafe">
+    <figure class="block-photo">
+      <img src="assets/cafe.jpg" alt="窓辺のテーブルに置かれた牛乳瓶とソフトクリーム" loading="lazy">
+    </figure>
+    <p class="block-label">CAFE — 牧場カフェ</p>
+    <p class="block-text">窓の向こうに放牧地を眺めながら、搾りたてミルクのソフトクリームとコーヒーをどうぞ。</p>
+  </section>
+
+  <!-- PRICE + ORDER -->
+  <section class="order" id="order">
+    <p class="price">牧場セット ¥3,800〜（牛乳・チーズ・バター）</p>
+    <form class="order-bar" action="#order" method="get">
+      <label class="field">
+        <span>SET</span>
+        <select name="set">
+          <option value="standard" selected>牧場セット</option>
+          <option value="cheese">チーズ食べ比べセット</option>
+          <option value="milk">牛乳・ヨーグルトセット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>QTY</span>
+        <select name="qty">
+          <option value="1" selected>1セット</option>
+          <option value="2">2セット</option>
+          <option value="3">3セット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>DELIVERY</span>
+        <input type="date" name="delivery" value="2026-12-20" required>
+      </label>
+      <button type="submit" class="order-btn">注文する</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer-logo">NANATSUBOSHI FARM</p>
+  <p class="footer-copy">© 2026 NANATSUBOSHI FARM — 架空の店舗サイトです（デザイン演習）</p>
+  <p class="palette" aria-hidden="true">
+    <span class="chip chip-navy"></span><span class="chip chip-white"></span><span class="chip chip-red"></span>
+    <span class="palette-text">PALETTE #2F304E / #FFFFFF / #D13A43</span>
+  </p>
+</footer>
+
+</body>
+</html>
