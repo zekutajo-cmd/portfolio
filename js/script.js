@@ -88,16 +88,20 @@ var WORK_DETAILS = [
   {
     cat: "GRAPHIC — Branding",
     title: "名刺デザイン",
-    lead: "名刺デザイン2種です。1つは架空のクリエイティブスタジオ「HANA CREATIVE STUDIO」の名刺で、水彩の花のアートを全面に使った両面デザイン（表面：氏名・連絡先／裏面：ロゴ）。もう1つは、MOGI自身の名刺です。どちらも「絵が余白に溶けていく」構図が共通のデザイン言語になっています。",
+    lead: "架空の企業・スタジオ向けの名刺デザイン全7種です。シンプルなビジネス名刺、水彩アートを全面に使った名刺、ポップなキャラクター名刺まで、業種のトーンに合わせて作り分けています。すべて両面デザインで、表面は情報面、裏面はロゴ・イラスト面の構成です。",
     points: [
-      "HANA CREATIVE STUDIO名刺：表面は情報面、裏面はロゴ面の両面構成",
-      "MOGI名刺：水彩の花と波のアートに、名前と肩書きを明朝で配置",
-      "押し花風のモチーフで、輪郭のはっきりした花は使わない方針"
+      "T&T（2案）：余白と罫線のシンプルなビジネス名刺。明るい案と黒地の案",
+      "NEKO STUDIO：大胆なタイポグラフィと猫のモチーフのポップな名刺",
+      "HANA CREATIVE STUDIO：水彩の花のアートを全面に使った両面デザイン",
+      "空野そら太：オリジナルキャラクターのポップな名刺",
+      "青葉商事：落ち着いた明朝のビジネス名刺。裏面は夕暮れの帰宅イラスト",
+      "波山商事：波のロゴマークと青のトーンで統一した名刺",
+      "MOGI自身の名刺も含む"
     ],
     spec: [
       ["制作種別", "自主制作"],
-      ["点数", "2種（両面デザイン含む）"],
-      ["使用ツール", "Illustrator"]
+      ["点数", "全7種（両面デザイン）"],
+      ["使用ツール", "Illustrator ／ Photoshop"]
     ]
   },
   {
@@ -119,6 +123,21 @@ var WORK_DETAILS = [
       ["件数", "全7件"],
       ["使用ツール", "HTML ／ CSS ／ Illustrator ／ Photoshop"]
     ]
+  },
+  {
+    cat: "GRAPHIC — Collage",
+    title: "コラージュ作品",
+    lead: "Photoshopで制作したコラージュ作品7点です。写真素材を切り貼りし、色・質感・スケールを重ねて1枚の世界観に仕上げる演習として制作しました。人物・風景・花などの素材を組み合わせ、シュルレアリスム的な画面構成を試しています。",
+    points: [
+      "全7点すべてPhotoshopのレイヤーワークで制作",
+      "切り抜き・色調補正・質感の統一まで一貫して実施",
+      "素材の組み合わせで物語性のある画面を作る演習"
+    ],
+    spec: [
+      ["制作種別", "自主制作"],
+      ["点数", "全7点"],
+      ["使用ツール", "Photoshop"]
+    ]
   }
 ];
 
@@ -135,10 +154,31 @@ var WORK_GALLERY = {
     ["img/banners/banner-09-axolia.png", "09 AXOLIA（728×90）「その単純作業、まだ手作業ですか？」"],
     ["img/banners/banner-10-yohaku.png", "10 余白文化美術館（1080×1920）「境界線の、その先へ。」"]
   ]},
-  5: { cols: 1, items: [
-    ["img/card/hana-front.webp", "HANA CREATIVE STUDIO 名刺 — 表面（氏名・連絡先）"],
-    ["img/card/hana-back.webp", "HANA CREATIVE STUDIO 名刺 — 裏面（ロゴ）"],
+  5: { cols: 2, items: [
+    ["img/card/card1-front.jpg", "T&T 名刺 案1 — 表面"],
+    ["img/card/card1-back.jpg", "T&T 名刺 案1 — 裏面"],
+    ["img/card/card2-front.jpg", "T&T 名刺 案2 — 表面"],
+    ["img/card/card2-back.jpg", "T&T 名刺 案2 — 裏面"],
+    ["img/card/card3-front.jpg", "NEKO STUDIO 名刺 — 表面"],
+    ["img/card/card3-back.jpg", "NEKO STUDIO 名刺 — 裏面"],
+    ["img/card/card4-front.jpg", "HANA CREATIVE STUDIO 名刺 — 表面"],
+    ["img/card/card4-back.jpg", "HANA CREATIVE STUDIO 名刺 — 裏面"],
+    ["img/card/card5-front.jpg", "空野そら太 名刺 — 表面"],
+    ["img/card/card5-back.jpg", "空野そら太 名刺 — 裏面"],
+    ["img/card/card6-front.jpg", "青葉商事 名刺 — 表面"],
+    ["img/card/card6-back.jpg", "青葉商事 名刺 — 裏面"],
+    ["img/card/card7-front.jpg", "波山商事 名刺 — 表面"],
+    ["img/card/card7-back.jpg", "波山商事 名刺 — 裏面"],
     ["img/card/mogi-card.jpg", "MOGI 名刺 — 水彩デザイン"]
+  ]},
+  7: { cols: 2, items: [
+    ["img/collage/collage-1.jpg", "コラージュ作品 01"],
+    ["img/collage/collage-2.jpg", "コラージュ作品 02"],
+    ["img/collage/collage-3.jpg", "コラージュ作品 03"],
+    ["img/collage/collage-4.jpg", "コラージュ作品 04"],
+    ["img/collage/collage-5.jpg", "コラージュ作品 05"],
+    ["img/collage/collage-6.jpg", "コラージュ作品 06"],
+    ["img/collage/collage-7.jpg", "コラージュ作品 07"]
   ]}
 };
 
