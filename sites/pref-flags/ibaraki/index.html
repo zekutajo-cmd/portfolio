@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HITACHI NATTO — 常陸納豆工房</title>
+<meta name="description" content="常陸の大地で、ねばる旨みを。茨城の架空納豆工房「常陸納豆工房」。関東平野の大豆を藁苞で発酵させた藁納豆・カップ納豆・黒豆納豆を直売。直売所併設。常陸納豆セット ¥2,600〜。">
+<link rel="icon" href="data:image/svg+xml,<svg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'><rect%20width='64'%20height='64'%20fill='%233B4AA9'/><text%20x='32'%20y='43'%20font-family='Georgia,serif'%20font-size='32'%20fill='%23ffffff'%20text-anchor='middle'>H</text></svg>">
+<meta name="theme-color" content="#3B4AA9">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HITACHI NATTO — 常陸納豆工房">
+<meta property="og:description" content="常陸の大地で、ねばる旨みを。茨城の架空納豆工房「常陸納豆工房」。関東平野の大豆を藁苞で発酵させた藁納豆・カップ納豆・黒豆納豆を直売。直売所併設。常陸納豆セット ¥2,600〜。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-row">
+    <h1 class="masthead-logo">HITACHI NATTO</h1>
+    <span class="masthead-issue">No. 003 — IBARAKI</span>
+  </div>
+  <nav class="masthead-nav" aria-label="メインナビゲーション">
+    <a href="#field">FIELD</a><span>/</span>
+    <a href="#ferment">FERMENT</a><span>/</span>
+    <a href="#table">TABLE</a><span>/</span>
+    <a href="#order">ORDER</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <figure class="hero-photo">
+      <img src="assets/hero.jpg" alt="筑波山を望む大豆畑と青空" width="1920" height="1280">
+    </figure>
+    <h2 class="hero-title">常陸の大地で、ねばる旨みを。</h2>
+    <p class="hero-copy">常陸納豆工房の藁納豆</p>
+  </section>
+
+  <!-- FIELD -->
+  <section class="block" id="field">
+    <figure class="block-photo">
+      <img src="assets/field.jpg" alt="朝露をまとった大豆の鞘" loading="lazy">
+    </figure>
+    <p class="block-label">FIELD — 大豆畑</p>
+    <p class="block-text">筑波山を望む関東平野の畑で、大豆は夏の陽を浴びて育ちます。朝露をまとった鞘が色づく頃、収穫の季節を迎えます。</p>
+  </section>
+
+  <!-- FERMENT -->
+  <section class="block block-right" id="ferment">
+    <figure class="block-photo">
+      <img src="assets/ferment.jpg" alt="発酵室の木棚に並ぶ藁苞納豆" loading="lazy">
+    </figure>
+    <p class="block-label">FERMENT — 発酵</p>
+    <p class="block-text">蒸し上げた大豆を藁苞に包み、発酵室で一晩寝かせます。藁の香りと納豆菌の働きが、ねばりと旨みを引き出します。</p>
+  </section>
+
+  <!-- TABLE -->
+  <section class="block block-narrow" id="table">
+    <figure class="block-photo">
+      <img src="assets/table.jpg" alt="窓辺の食卓に置かれた納豆ご飯と味噌汁、箸で持ち上げた納豆の糸" loading="lazy">
+    </figure>
+    <p class="block-label">TABLE — 食卓</p>
+    <p class="block-text">窓辺の食卓で、炊きたてのご飯に納豆をのせてどうぞ。直売所では、できたての藁納豆と季節の漬物をご用意しています。</p>
+  </section>
+
+  <!-- PRICE + ORDER -->
+  <section class="order" id="order">
+    <p class="price">常陸納豆セット ¥2,600〜（藁納豆・カップ納豆・黒豆納豆）</p>
+    <form class="order-bar" action="#order" method="get">
+      <label class="field">
+        <span>SET</span>
+        <select name="set">
+          <option value="standard" selected>常陸納豆セット</option>
+          <option value="wara">藁納豆詰め合わせ</option>
+          <option value="kuromame">黒豆納豆セット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>QTY</span>
+        <select name="qty">
+          <option value="1" selected>1セット</option>
+          <option value="2">2セット</option>
+          <option value="3">3セット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>DELIVERY</span>
+        <input type="date" name="delivery" value="2026-12-20" required>
+      </label>
+      <button type="submit" class="order-btn">注文する</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer-logo">HITACHI NATTO</p>
+  <p class="footer-copy">© 2026 HITACHI NATTO — 架空の店舗サイトです（デザイン演習）</p>
+  <p class="palette" aria-hidden="true">
+    <span class="chip chip-blue"></span><span class="chip chip-white"></span>
+    <span class="palette-text">PALETTE #3B4AA9 / #FFFFFF</span>
+  </p>
+</footer>
+
+</body>
+</html>
