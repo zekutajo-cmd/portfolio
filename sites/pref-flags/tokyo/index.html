@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GINZA BAKERY — 銀座パン工房</title>
+<meta name="description" content="銀座で焼く、あんぱんの香り。東京の架空ベーカリー「銀座パン工房」。あんぱん発祥の地・銀座で焼くあんぱん・食パン・クロワッサンを直売。イートイン併設。銀座パンセット ¥2,400〜。">
+<link rel="icon" href="data:image/svg+xml,<svg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'><rect%20width='64'%20height='64'%20fill='%2363487C'/><text%20x='32'%20y='43'%20font-family='Georgia,serif'%20font-size='32'%20fill='%23ffffff'%20text-anchor='middle'>G</text></svg>">
+<meta name="theme-color" content="#63487C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GINZA BAKERY — 銀座パン工房">
+<meta property="og:description" content="銀座で焼く、あんぱんの香り。東京の架空ベーカリー「銀座パン工房」。あんぱん発祥の地・銀座で焼くあんぱん・食パン・クロワッサンを直売。イートイン併設。銀座パンセット ¥2,400〜。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-row">
+    <h1 class="masthead-logo">GINZA BAKERY</h1>
+    <span class="masthead-issue">No. 005 — TOKYO</span>
+  </div>
+  <nav class="masthead-nav" aria-label="メインナビゲーション">
+    <a href="#dough">DOUGH</a><span>/</span>
+    <a href="#oven">OVEN</a><span>/</span>
+    <a href="#table">TABLE</a><span>/</span>
+    <a href="#order">ORDER</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <figure class="hero-photo">
+      <img src="assets/hero.jpg" alt="棚にあんぱんと食パンが並ぶ明るいベーカリーの店内" width="1920" height="1280">
+    </figure>
+    <h2 class="hero-title">銀座で焼く、あんぱんの香り。</h2>
+    <p class="hero-copy">銀座パン工房のあんぱん</p>
+  </section>
+
+  <!-- DOUGH -->
+  <section class="block" id="dough">
+    <figure class="block-photo">
+      <img src="assets/dough.jpg" alt="粉をまぶした木の台でパン生地を練る手" loading="lazy">
+    </figure>
+    <p class="block-label">DOUGH — 生地</p>
+    <p class="block-text">夜明け前の工房で、生地は静かに膨らみます。国産小麦粉に酒種を合わせ、じっくり発酵させた生地は、ほのかに甘く、しっとりとした口当たりに焼き上がります。</p>
+  </section>
+
+  <!-- OVEN -->
+  <section class="block block-right" id="oven">
+    <figure class="block-photo">
+      <img src="assets/oven.jpg" alt="窯から取り出したばかりの焼きたてパンが並ぶ天板" loading="lazy">
+    </figure>
+    <p class="block-label">OVEN — 窯焼き</p>
+    <p class="block-text">窯の余熱で一気に焼き上げることで、皮は香ばしく、中はふんわり。あんぱん・食パン・クロワッサンは、焼き上がりの時間に合わせて店頭に並びます。</p>
+  </section>
+
+  <!-- TABLE -->
+  <section class="block block-narrow" id="table">
+    <figure class="block-photo">
+      <img src="assets/table.jpg" alt="窓辺の食卓に置かれた食パンとあんぱん、クロワッサンとコーヒー" loading="lazy">
+    </figure>
+    <p class="block-label">TABLE — 食卓</p>
+    <p class="block-text">窓辺の食卓で、焼きたての食パンとコーヒーをどうぞ。イートインでは、あんぱんと季節のジャムをご用意しています。</p>
+  </section>
+
+  <!-- PRICE + ORDER -->
+  <section class="order" id="order">
+    <div class="guide">
+      <img class="guide-char" src="assets/edomaru.png" alt="案内役のちびキャラ「えどまる」" width="640" height="992">
+      <div class="guide-bubble">
+        <p class="guide-name">えどまる</p>
+        <p class="guide-line">銀座パン工房の案内役だよ。焼きたてあんぱんの香りが自慢なんだ！</p>
+      </div>
+    </div>
+    <p class="price">銀座パンセット ¥2,400〜（あんぱん・食パン・クロワッサン）</p>
+    <form class="order-bar" action="#order" method="get">
+      <label class="field">
+        <span>SET</span>
+        <select name="set">
+          <option value="standard" selected>銀座パンセット</option>
+          <option value="anpan">あんぱん詰め合わせ</option>
+          <option value="shokupan">食パンセット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>QTY</span>
+        <select name="qty">
+          <option value="1" selected>1セット</option>
+          <option value="2">2セット</option>
+          <option value="3">3セット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>DELIVERY</span>
+        <input type="date" name="delivery" value="2026-12-20" required>
+      </label>
+      <button type="submit" class="order-btn">注文する</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer-logo">GINZA BAKERY</p>
+  <p class="footer-copy">© 2026 GINZA BAKERY — 架空の店舗サイトです（デザイン演習）</p>
+  <p class="palette" aria-hidden="true">
+    <span class="chip chip-purple"></span><span class="chip chip-white"></span>
+    <span class="palette-text">PALETTE #63487C / #FFFFFF</span>
+  </p>
+</footer>
+
+</body>
+</html>
