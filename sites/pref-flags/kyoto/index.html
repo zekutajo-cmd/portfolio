@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KYO MACHIYA CAFE — 京町家カフェ</title>
+<meta name="description" content="町家の坪庭で、抹茶の甘味を。京都の架空和カフェ「京町家カフェ」。宇治抹茶のパフェと季節の生菓子、京焼の器を扱う町家カフェ。京甘味セット ¥3,000〜。">
+<link rel="icon" href="data:image/svg+xml,<svg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'><rect%20width='64'%20height='64'%20fill='%239B1C8D'/><text%20x='32'%20y='43'%20font-family='Georgia,serif'%20font-size='32'%20fill='%23ffffff'%20text-anchor='middle'>K</text></svg>">
+<meta name="theme-color" content="#9B1C8D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KYO MACHIYA CAFE — 京町家カフェ">
+<meta property="og:description" content="町家の坪庭で、抹茶の甘味を。京都の架空和カフェ「京町家カフェ」。宇治抹茶のパフェと季節の生菓子、京焼の器を扱う町家カフェ。京甘味セット ¥3,000〜。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-row">
+    <h1 class="masthead-logo">KYO MACHIYA CAFE</h1>
+    <span class="masthead-issue">No. 006 — KYOTO</span>
+  </div>
+  <nav class="masthead-nav" aria-label="メインナビゲーション">
+    <a href="#garden">GARDEN</a><span>/</span>
+    <a href="#sweets">SWEETS</a><span>/</span>
+    <a href="#craft">CRAFT</a><span>/</span>
+    <a href="#order">ORDER</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <figure class="hero-photo">
+      <img src="assets/hero.jpg" alt="坪庭を望む町家カフェの畳の席と木のテーブル" width="1920" height="1280">
+    </figure>
+    <h2 class="hero-title">町家の坪庭で、抹茶の甘味を。</h2>
+    <p class="hero-copy">京町家カフェの抹茶パフェ</p>
+  </section>
+
+  <!-- GARDEN -->
+  <section class="block" id="garden">
+    <figure class="block-photo">
+      <img src="assets/garden.jpg" alt="苔と青もみじ、石灯籠のある町家の坪庭" loading="lazy">
+    </figure>
+    <p class="block-label">GARDEN — 坪庭</p>
+    <p class="block-text">格子の向こうに、苔と青もみじの坪庭が広がります。季節ごとに表情を変える小さな庭を眺めながら、ゆっくりとお茶の時間をお過ごしください。</p>
+  </section>
+
+  <!-- SWEETS -->
+  <section class="block block-right" id="sweets">
+    <figure class="block-photo">
+      <img src="assets/sweets.jpg" alt="抹茶パフェと季節の生菓子、お茶がのった木のトレイ" loading="lazy">
+    </figure>
+    <p class="block-label">SWEETS — 甘味</p>
+    <p class="block-text">宇治の抹茶を使ったパフェに、白玉と小豆を重ねました。季節の生菓子と一緒に、町家の午後をどうぞ。</p>
+  </section>
+
+  <!-- CRAFT -->
+  <section class="block block-narrow" id="craft">
+    <figure class="block-photo">
+      <img src="assets/craft.jpg" alt="木の棚に並ぶ白と紫の釉薬の京焼の器" loading="lazy">
+    </figure>
+    <p class="block-label">CRAFT — 工芸</p>
+    <p class="block-text">店内で使う器は、京都の窯元で焼かれた京焼です。気に入った器は、店頭の工芸コーナーでお求めいただけます。</p>
+  </section>
+
+  <!-- PRICE + ORDER -->
+  <section class="order" id="order">
+    <div class="guide">
+      <img class="guide-char" src="assets/mascot.png" alt="案内役のちびキャラ「まっちゃこ」" width="1600" height="1600">
+      <div class="guide-bubble">
+        <p class="guide-name">まっちゃこ</p>
+        <p class="guide-line">京町家カフェの案内役どす。抹茶パフェと京焼の器、見ていっておくれやす！</p>
+      </div>
+    </div>
+    <p class="price">京甘味セット ¥3,000〜（抹茶・生菓子・京焼小皿）</p>
+    <form class="order-bar" action="#order" method="get">
+      <label class="field">
+        <span>SET</span>
+        <select name="set">
+          <option value="standard" selected>京甘味セット</option>
+          <option value="matcha">抹茶詰め合わせ</option>
+          <option value="utsuwa">京焼の器セット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>QTY</span>
+        <select name="qty">
+          <option value="1" selected>1セット</option>
+          <option value="2">2セット</option>
+          <option value="3">3セット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>DELIVERY</span>
+        <input type="date" name="delivery" value="2026-12-20" required>
+      </label>
+      <button type="submit" class="order-btn">注文する</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer-logo">KYO MACHIYA CAFE</p>
+  <p class="footer-copy">© 2026 KYO MACHIYA CAFE — 架空の店舗サイトです（デザイン演習）</p>
+  <p class="palette" aria-hidden="true">
+    <span class="chip chip-murasaki"></span><span class="chip chip-white"></span><span class="chip chip-gold"></span>
+    <span class="palette-text">PALETTE #9B1C8D / #FFFFFF / #C9A227</span>
+  </p>
+</footer>
+
+</body>
+</html>

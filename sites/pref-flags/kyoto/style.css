@@ -1,0 +1,132 @@
+/* KYO MACHIYA CAFE — Kyoto flag palette: akamurasaki #9B1C8D / white #FFFFFF / akakin #C9A227
+   京都府旗（1976年11月2日制定、京都府告示第628号「京都府の府旗の制定」）：
+   「地色は、赤紫(マンセル記号10P3.7/15)とし、マークの部分は、白と赤金とする」
+   と公式に定められている。
+   出典：京都府例規集「京都府の府旗の制定」
+   （https://www.pref.kyoto.jp/reiki/reiki_honbun/a300RG00000919.html）
+   府章は、六葉形が古都の格調高い土地柄を表し、中央に「京」の文字を
+   ひとがたのように表し、全体として全府民のまとまりと力の結びつきを表すもの。
+   出典：京都府ホームページ「京都府紹介」（https://www.pref.kyoto.jp/intro/）
+   地色の赤紫は、公式のマンセル値10P 3.7/15をWeb表示用にsRGBへ換算した #9B1C8D を使用。
+   換算方法：マンセル再現色表（Newhall・Nickerson・Judd 1943）で10P 3.7/15を
+   xyY（標準光C）(0.3345, 0.1712, 0.0988) とし、Bradford法で標準光C→D65へ色順応してsRGB化
+   （白とのコントラスト 7.13:1）。
+   赤金は告示に色数値の指定がないため、Web表示用に金色の代表値 #C9A227 を
+   アクセントとして使用（JIS慣用色名でも金色は金属色のためマンセル値の指定なし）。
+   注文バーの淡紫 #F5EFF5・罫線 #DBB3D6・ボタンhover用の濃紫 #5F1156 は、
+   赤紫の同系色の濃淡（文字コントラスト確保のため）。
+   府章・府旗の図柄そのものは使用せず、配色テーマのみを採用。 */
+:root{
+  --murasaki:#9B1C8D;
+  --murasaki-deep:#5F1156;
+  --gold:#C9A227;
+  --pale:#F5EFF5;
+  --ink:#333333;
+  --gray:#8a8a8a;
+  --line:#DBB3D6;
+  --sans:"Inter","Noto Sans JP",sans-serif;
+  --serif:"Noto Serif JP",serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.9;font-weight:300}
+img{display:block;max-width:100%}
+a{color:inherit}
+
+/* ---------- Masthead ---------- */
+.masthead{max-width:1320px;margin:0 auto;padding:44px 60px 0}
+.masthead-row{display:flex;justify-content:space-between;align-items:baseline;
+  border-bottom:1px solid var(--murasaki);padding-bottom:20px}
+.masthead-logo{font-weight:500;color:var(--murasaki);letter-spacing:.24em;
+  font-size:clamp(22px,2.6vw,36px);line-height:1}
+.masthead-issue{font-size:11.5px;letter-spacing:.18em;color:var(--ink)}
+.masthead-nav{display:flex;gap:9px;padding-top:14px;
+  font-size:10.5px;letter-spacing:.3em;color:var(--ink)}
+.masthead-nav a{text-decoration:none}
+.masthead-nav a:hover{color:var(--murasaki-deep)}
+.masthead-nav span{color:var(--gray)}
+
+/* ---------- Hero ---------- */
+.hero{max-width:1320px;margin:0 auto;padding:40px 60px 0}
+.hero-photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.hero-title{font-family:var(--serif);font-weight:500;color:var(--murasaki);letter-spacing:.04em;
+  font-size:clamp(30px,4vw,54px);line-height:1.3;padding:64px 0 6px}
+.hero-copy{color:var(--murasaki);font-size:16px;letter-spacing:.14em}
+.hero-copy::before{content:"◆ ";color:var(--gold)}
+
+/* ---------- Photo blocks ---------- */
+.block{max-width:1140px;margin:0 auto;padding:110px 60px 0}
+.block-photo img{width:100%;height:auto;aspect-ratio:21/10;object-fit:cover}
+.block-right{padding-left:180px}
+.block-narrow{padding-right:220px}
+.block-label{font-size:11px;letter-spacing:.3em;color:var(--murasaki);padding-top:20px}
+.block-label::before{content:"◆ ";color:var(--gold);letter-spacing:0}
+.block-text{font-size:14.5px;color:var(--ink);padding-top:6px}
+
+/* ---------- Order ---------- */
+.order{max-width:1320px;margin:0 auto;padding:110px 60px 0}
+.guide{display:flex;align-items:center;gap:28px;padding-bottom:40px}
+.guide-char{width:132px;height:auto;flex:none}
+.guide-bubble{background:var(--pale);border-radius:18px;padding:18px 24px;position:relative}
+.guide-bubble::before{content:"";position:absolute;left:-9px;top:50%;margin-top:-9px;
+  border:9px solid transparent;border-right-color:var(--pale);border-left:none}
+.guide-name{color:var(--murasaki);font-weight:500;letter-spacing:.2em;font-size:13px}
+.guide-line{font-size:14.5px;color:var(--ink);padding-top:4px}
+.price{font-size:17px;color:var(--murasaki);letter-spacing:.08em;padding-bottom:22px}
+.order-bar{background:var(--pale);display:flex;align-items:flex-end;gap:56px;
+  padding:30px 44px}
+.field{display:flex;flex-direction:column;gap:2px}
+.field span{font-size:9.5px;letter-spacing:.3em;color:var(--ink)}
+.field input{border:none;background:transparent;font-family:var(--sans);
+  font-size:16.5px;color:var(--ink);width:9em;padding:2px 0}
+.field input:focus{outline:none}
+.order-btn{margin-left:auto;background:var(--murasaki);color:#fff;border:none;
+  font-family:var(--sans);font-size:13.5px;letter-spacing:.2em;
+  padding:16px 42px;cursor:pointer;transition:.3s}
+.order-btn:hover{background:var(--murasaki-deep)}
+
+/* ---------- Footer ---------- */
+.footer{position:relative;text-align:center;padding:70px 60px 50px;max-width:1320px;margin:0 auto}
+.footer-logo{font-weight:500;color:var(--murasaki);letter-spacing:.26em;font-size:16px}
+.footer-copy{font-size:10.5px;color:var(--gray);letter-spacing:.1em;padding-top:8px}
+.palette{position:absolute;right:60px;bottom:50px;display:flex;align-items:center;gap:7px}
+.chip{width:16px;height:16px;display:inline-block}
+.chip-murasaki{background:var(--murasaki)}
+.chip-white{background:#fff;border:1px solid #bbb}
+.chip-gold{background:var(--gold)}
+.palette-text{font-size:9.5px;color:var(--gray);letter-spacing:.06em;margin-left:6px}
+
+@media (max-width:900px){
+  .masthead,.hero,.order{padding-left:24px;padding-right:24px}
+  .masthead-logo{font-size:19px;letter-spacing:.14em;white-space:nowrap}
+  .masthead-issue{font-size:10px;letter-spacing:.1em;text-align:right}
+  .block,.block-right,.block-narrow{padding-left:24px;padding-right:24px}
+  .order-bar{flex-direction:column;align-items:stretch;gap:18px}
+  .order-btn{margin-left:0}
+  .guide{gap:16px;padding-bottom:32px}
+  .guide-char{width:96px}
+  .guide-bubble{padding:14px 18px}
+  .field select{width:100%;font-size:15px}
+  .palette{position:static;justify-content:center;margin-top:24px}
+}
+
+/* ---------- Detail pass ---------- */
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--murasaki);color:#fff}
+a,button{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--murasaki);outline-offset:3px}
+section[id]{scroll-margin-top:24px}
+.block-photo{overflow:hidden}
+.block-photo img{transition:transform .8s ease}
+.block:hover .block-photo img{transform:scale(1.025)}
+.field select{border:none;background:transparent;font-family:var(--sans);
+  font-size:16.5px;color:var(--ink);padding:2px 0;cursor:pointer}
+.field input[type="date"]{cursor:pointer;width:10.5em}
+.field input[type="date"]::-webkit-calendar-picker-indicator{opacity:.55;cursor:pointer}
+.order-btn:active{transform:translateY(1px)}
+.hero-photo img{transition:filter .5s ease}
+.hero-photo:hover img{filter:brightness(1.03)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
