@@ -259,9 +259,9 @@ var WORK_LINKS = {
     card.addEventListener('click', function(){
       var d = WORK_DETAILS[i];
       if(!d) return;
-      var svg = card.querySelector('.thumb svg');
-      visual.querySelectorAll('svg').forEach(function(s){ s.remove(); });
-      if(svg) visual.insertBefore(svg.cloneNode(true), closeBtn);
+      var thumbEl = card.querySelector('.thumb img, .thumb svg');
+      visual.querySelectorAll('svg, img').forEach(function(s){ s.remove(); });
+      if(thumbEl) visual.insertBefore(thumbEl.cloneNode(true), closeBtn);
       document.getElementById('mCat').textContent = d.cat;
       document.getElementById('mTitle').textContent = d.title;
       document.getElementById('mLead').textContent = d.lead;
