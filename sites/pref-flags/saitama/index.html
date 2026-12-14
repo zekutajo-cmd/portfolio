@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUSASHI UDON — 武蔵野うどん工房</title>
+<meta name="description" content="武蔵野の麦で、力強い一本を。埼玉の架空うどん工房「武蔵野うどん工房」。武蔵野台地の地粉で打つ肉汁うどん・ざるうどん・地粉うどんを直売。直売所併設。武蔵野うどんセット ¥2,800〜。">
+<link rel="icon" href="data:image/svg+xml,<svg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'><rect%20width='64'%20height='64'%20fill='%23BC1A33'/><text%20x='32'%20y='43'%20font-family='Georgia,serif'%20font-size='32'%20fill='%23ffffff'%20text-anchor='middle'>M</text></svg>">
+<meta name="theme-color" content="#BC1A33">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MUSASHI UDON — 武蔵野うどん工房">
+<meta property="og:description" content="武蔵野の麦で、力強い一本を。埼玉の架空うどん工房「武蔵野うどん工房」。武蔵野台地の地粉で打つ肉汁うどん・ざるうどん・地粉うどんを直売。直売所併設。武蔵野うどんセット ¥2,800〜。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-row">
+    <h1 class="masthead-logo">MUSASHI UDON</h1>
+    <span class="masthead-issue">No. 004 — SAITAMA</span>
+  </div>
+  <nav class="masthead-nav" aria-label="メインナビゲーション">
+    <a href="#wheat">WHEAT</a><span>/</span>
+    <a href="#mill">MILL</a><span>/</span>
+    <a href="#table">TABLE</a><span>/</span>
+    <a href="#order">ORDER</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <figure class="hero-photo">
+      <img src="assets/hero.jpg" alt="黄金色の小麦畑と水車小屋のある農家" width="1920" height="1280">
+    </figure>
+    <h2 class="hero-title">武蔵野の麦で、力強い一本を。</h2>
+    <p class="hero-copy">武蔵野うどん工房の肉汁うどん</p>
+  </section>
+
+  <!-- WHEAT -->
+  <section class="block" id="wheat">
+    <figure class="block-photo">
+      <img src="assets/wheat.jpg" alt="朝露をまとった小麦の穂" loading="lazy">
+    </figure>
+    <p class="block-label">WHEAT — 小麦畑</p>
+    <p class="block-text">武蔵野台地の畑で、小麦は冬の寒さに耐えて育ちます。春の陽を浴びて穂が色づく頃、製粉の季節を迎えます。平野を渡る風が、麺のコシを育てます。</p>
+  </section>
+
+  <!-- MILL -->
+  <section class="block block-right" id="mill">
+    <figure class="block-photo">
+      <img src="assets/mill.jpg" alt="木の台でうどん生地を練る手と切りそろえた麺" loading="lazy">
+    </figure>
+    <p class="block-label">MILL — 製麺</p>
+    <p class="block-text">地粉を塩水で練り、踏んで寝かせてから手切りします。太くて力強い麺は、肉汁うどん・ざるうどん・地粉うどんとして、直売所とオンラインでお届けします。</p>
+  </section>
+
+  <!-- TABLE -->
+  <section class="block block-narrow" id="table">
+    <figure class="block-photo">
+      <img src="assets/table.jpg" alt="窓辺の食卓に置かれたざるうどんと肉汁、箸で持ち上げた麺" loading="lazy">
+    </figure>
+    <p class="block-label">TABLE — 食卓</p>
+    <p class="block-text">窓辺の食卓で、温かい肉汁に冷たい麺をつけてどうぞ。直売所では、打ちたての麺と季節の野菜をご用意しています。</p>
+  </section>
+
+  <!-- PRICE + ORDER -->
+  <section class="order" id="order">
+    <p class="price">武蔵野うどんセット ¥2,800〜（肉汁うどん・ざるうどん・地粉うどん）</p>
+    <form class="order-bar" action="#order" method="get">
+      <label class="field">
+        <span>SET</span>
+        <select name="set">
+          <option value="standard" selected>武蔵野うどんセット</option>
+          <option value="nikujiru">肉汁うどん詰め合わせ</option>
+          <option value="jifun">地粉うどんセット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>QTY</span>
+        <select name="qty">
+          <option value="1" selected>1セット</option>
+          <option value="2">2セット</option>
+          <option value="3">3セット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>DELIVERY</span>
+        <input type="date" name="delivery" value="2026-12-20" required>
+      </label>
+      <button type="submit" class="order-btn">注文する</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer-logo">MUSASHI UDON</p>
+  <p class="footer-copy">© 2026 MUSASHI UDON — 架空の店舗サイトです（デザイン演習）</p>
+  <p class="palette" aria-hidden="true">
+    <span class="chip chip-red"></span><span class="chip chip-white"></span>
+    <span class="palette-text">PALETTE #BC1A33 / #FFFFFF</span>
+  </p>
+</footer>
+
+</body>
+</html>
