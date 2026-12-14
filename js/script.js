@@ -41,6 +41,7 @@ var WORK_DETAILS = [
     title: "MOGI ポートフォリオサイト",
     lead: "このサイトです。Webデザイナー MOGI のポートフォリオとして、2027年のキーカラー「Aqua Splash」を通し色に設計しました。余白と波のモチーフで、静かで伝わるデザインという制作姿勢そのものを表現しています。",
     points: [
+      "下のリンクから、このサイトを開けます",
       "キーカラーは PANTONE 14-4812 Aqua Splash（#85CED1）、文字色は濃ティールで統一",
       "About／Works／Skills／Services／Contact の1ページ構成で、制作実績はクリックで詳細表示",
       "スマートフォンでも崩れないレスポンシブ対応",
@@ -209,6 +210,9 @@ var WORK_LINKS = {
   ],
   1: [
     ["ベーカリーカフェ 麦の実（全6ページ）", "トップ／メニュー／こだわり／アクセス／お知らせ／お問い合わせ", "sites/mugi/index.html"]
+  ],
+  2: [
+    ["MOGI ポートフォリオサイト（このサイト）", "About／Works／Skills／Services／Contact の1ページ構成", "index.html"]
   ],
   3: [
     ["木澄舎工務店", "注文住宅・リノベーション／長野県松本市（WordPress）", "sites/kisumisha/index.html"],

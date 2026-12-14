@@ -56,6 +56,8 @@ a{color:inherit}
   font-family:var(--sans);font-size:13.5px;letter-spacing:.2em;
   padding:16px 42px;cursor:pointer;transition:.3s}
 .booking-btn:hover{background:#013d8a}
+.booking-result{margin-top:22px;background:var(--pale);color:var(--deep);font-size:15px;
+  letter-spacing:.04em;line-height:1.9;padding:18px 26px}
 
 /* ---------- Footer ---------- */
 .footer{position:relative;text-align:center;padding:70px 60px 50px;max-width:1320px;margin:0 auto}

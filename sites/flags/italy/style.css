@@ -22,6 +22,9 @@ a{color:inherit}
   font-size:clamp(48px,6.4vw,92px);line-height:1.15;letter-spacing:.03em;padding-top:10px}
 .masthead-rule{display:block;width:180px;height:2px;background:var(--red);margin:14px auto 10px}
 .masthead-issue{font-size:11.5px;letter-spacing:.24em;color:var(--ink)}
+.masthead-nav{display:flex;justify-content:center;gap:34px;margin-top:20px;flex-wrap:wrap}
+.masthead-nav a{font-size:11px;letter-spacing:.3em;color:var(--ink);text-decoration:none;padding-bottom:4px;border-bottom:1px solid transparent;transition:.3s}
+.masthead-nav a:hover{color:var(--green);border-bottom-color:var(--red)}
 
 /* ---------- Hero ---------- */
 .hero{position:relative}

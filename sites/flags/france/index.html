@@ -103,7 +103,8 @@
     <h3>RÉSERVATION</h3>
     <p class="reservation-jp">ご予約はお電話、または店頭にて承ります。</p>
     <p class="reservation-note">焼き上がりは8:00／11:00／15:00の3回。数に限りがあるため、週末分はお早めのご予約をおすすめします。</p>
-    <a class="reservation-btn" href="tel:+33100000000">予約する</a>
+    <button type="button" class="reservation-btn" id="reserveBtn">予約する</button>
+    <p class="reservation-done" id="reserveDone" hidden>ご予約リクエストを受け付けました。お電話（+33 1 00 00 00 00）でも承ります。<br>※デザイン演習のため、実際の予約はできません。</p>
   </section>
 </main>
 
@@ -116,5 +117,12 @@
   </p>
 </footer>
 
+<script>
+document.getElementById('reserveBtn').addEventListener('click', function () {
+  var done = document.getElementById('reserveDone');
+  done.hidden = false;
+  done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+});
+</script>
 </body>
 </html>

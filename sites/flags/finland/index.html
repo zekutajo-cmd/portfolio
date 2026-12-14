@@ -98,6 +98,7 @@
       </label>
       <button type="submit" class="booking-btn">空きを確認する</button>
     </form>
+    <p class="booking-result" id="bookingResult" hidden></p>
   </section>
 </main>
 
@@ -110,5 +111,20 @@
   </p>
 </footer>
 
+<script>
+document.querySelector('.booking-bar').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = e.target;
+  var ci = f.checkin.value, co = f.checkout.value, g = f.guests.value;
+  var res = document.getElementById('bookingResult');
+  if (ci && co && co <= ci) {
+    res.textContent = 'チェックアウト日はチェックイン日の翌日以降をお選びください。';
+  } else {
+    res.textContent = ci + ' 〜 ' + co + '・' + g + '名：空きがあります。ご予約はお電話で承ります。（デザイン演習のため、実際の予約はできません）';
+  }
+  res.hidden = false;
+  res.scrollIntoView({ behavior: 'smooth', block: 'center' });
+});
+</script>
 </body>
 </html>

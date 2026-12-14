@@ -11,8 +11,8 @@
   --sans:"Noto Sans JP",sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.8;font-weight:300}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.8;font-weight:300;overflow-x:clip}
 img{display:block;max-width:100%}
 a{color:inherit}
 
@@ -76,8 +76,9 @@ a{color:inherit}
 .reservation-jp{font-size:17px;font-weight:400;letter-spacing:.1em;margin-bottom:10px}
 .reservation-note{font-size:13.5px;color:rgba(255,255,255,.85);margin-bottom:36px}
 .reservation-btn{display:inline-block;text-decoration:none;background:#fff;color:var(--blue);
-  font-size:14px;font-weight:700;letter-spacing:.2em;padding:15px 52px;transition:.3s}
+  font-family:inherit;font-size:14px;font-weight:700;letter-spacing:.2em;padding:15px 52px;border:none;cursor:pointer;transition:.3s}
 .reservation-btn:hover{background:var(--red);color:#fff}
+.reservation-done{margin-top:26px;font-size:14px;line-height:1.9;color:#fff}
 
 /* ---------- Footer ---------- */
 .footer{text-align:center;padding:56px 24px 48px}

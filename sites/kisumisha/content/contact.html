@@ -40,3 +40,15 @@
 <p>安曇野市・塩尻市など長野県中信地域を中心に対応しています。その他の地域も、まずはご相談ください。</p>
 <h3>見学会は予約が必要ですか？</h3>
 <p>施工中の現場・完成見学会ともに予約制です。フォームの種別で「現場・完成見学会の申し込み」をお選びください。</p>
+<script>
+document.querySelector('.contact-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var form = e.target;
+  var done = document.createElement('div');
+  done.setAttribute('style', 'border:1px solid #d8cfc2;border-radius:8px;padding:28px 24px;text-align:center;background:#fffdf8;');
+  done.innerHTML = '<h3 style="margin:0 0 10px;">送信ありがとうございました</h3><p style="margin:0;line-height:1.9;">お問い合わせを受け付けました。内容を確認のうえ、折り返しご連絡いたします。<br>※このサイトはポートフォリオ掲載用の架空サイトのため、実際に送信はされません。</p>';
+  form.parentNode.insertBefore(done, form.nextSibling);
+  form.style.display = 'none';
+  done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+});
+</script>

@@ -10,7 +10,7 @@
   --jp:"Noto Sans JP",sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}
 body{font-family:var(--jp);color:var(--ink);background:#fff;line-height:1.8;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}

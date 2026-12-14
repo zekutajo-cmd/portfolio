@@ -222,7 +222,7 @@ ul { list-style: none; }
 }
 
 /* ---------- Sections ---------- */
-.section { padding: 110px 0; position: relative; }
+.section { padding: 110px 0; position: relative; overflow: hidden; }
 .section--sand { background: var(--sand); }
 .section-head { margin-bottom: 56px; position: relative; }
 .section-head .num {

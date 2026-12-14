@@ -28,6 +28,9 @@ a{color:inherit}
   font-size:clamp(34px,4.4vw,62px);line-height:1;color:#fff;white-space:nowrap}
 .masthead-meta{display:flex;flex-direction:column;align-items:flex-end;gap:2px;
   font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--ink);padding-top:8px}
+.masthead-nav{display:flex;gap:22px;margin-top:12px;flex-wrap:wrap}
+.masthead-nav a{font-size:11px;letter-spacing:.22em;color:var(--ink);text-decoration:none;padding-bottom:3px;border-bottom:1px solid transparent;transition:.3s}
+.masthead-nav a:hover{color:var(--gold);border-bottom-color:var(--red)}
 
 /* ---------- Hero ---------- */
 .hero{padding:36px 48px 0}
