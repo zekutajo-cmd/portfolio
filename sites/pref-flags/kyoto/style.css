@@ -110,6 +110,75 @@ a{color:inherit}
   .palette{position:static;justify-content:center;margin-top:24px}
 }
 
+/* ---------- Sections (about / menu / season / info) ---------- */
+.section{max-width:1140px;margin:0 auto;padding:110px 60px 0}
+.section-title{font-family:var(--serif);font-weight:500;color:var(--murasaki);
+  font-size:clamp(24px,3vw,36px);line-height:1.4;padding:10px 0 28px}
+.section .block-photo{padding-bottom:8px}
+.about-cols{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.about-cols p{font-size:14.5px;color:var(--ink)}
+.about-points{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-top:36px}
+.about-points li{background:var(--pale);padding:22px 24px}
+.about-points strong{display:block;font-family:var(--serif);font-weight:600;color:var(--murasaki);
+  font-size:16px;letter-spacing:.06em;padding-bottom:6px}
+.about-points strong::before{content:"◆ ";color:var(--gold)}
+.about-points span{font-size:13.5px;color:var(--ink);line-height:1.8}
+
+/* ---------- Mascot guide (section) ---------- */
+.guide-mini{display:flex;align-items:center;gap:16px;margin-top:40px;max-width:640px}
+.guide-mini-img{width:64px;height:64px;object-fit:contain;flex:none;
+  background:#fff;border:1px solid var(--line);border-radius:10px}
+.guide-mini-bubble{position:relative;background:var(--pale);color:var(--ink);
+  font-size:13.5px;line-height:1.7;padding:12px 18px;border-radius:12px}
+.guide-mini-bubble::before{content:"";position:absolute;left:-7px;top:50%;
+  transform:translateY(-50%) rotate(45deg);width:14px;height:14px;background:var(--pale)}
+
+/* ---------- Menu ---------- */
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding-top:36px}
+.menu-item{border-top:1px solid var(--line);padding-top:18px}
+.menu-name{font-family:var(--serif);font-weight:600;color:var(--murasaki);
+  font-size:16.5px;letter-spacing:.04em;line-height:1.5}
+.menu-size{font-family:var(--sans);font-weight:400;font-size:12px;color:var(--gray);
+  letter-spacing:.06em;margin-left:6px;white-space:nowrap}
+.menu-desc{font-size:13.5px;color:var(--ink);line-height:1.8;padding-top:6px}
+.menu-price{font-size:17px;color:var(--murasaki);letter-spacing:.06em;padding-top:10px;font-weight:500}
+.menu-note{font-size:12.5px;color:var(--gray);padding-top:28px}
+
+/* ---------- Info ---------- */
+.info-list{border-top:1px solid var(--line)}
+.info-list>div{display:flex;gap:32px;padding:18px 0;border-bottom:1px solid var(--line)}
+.info-list dt{flex:none;width:130px;font-family:var(--serif);font-weight:600;
+  color:var(--murasaki);font-size:15px;letter-spacing:.08em}
+.info-list dd{font-size:14.5px;color:var(--ink)}
+
+/* ---------- Order total / confirm ---------- */
+.order-total{font-size:13px;color:var(--ink);letter-spacing:.08em;padding-bottom:6px}
+.order-total strong{font-size:19px;color:var(--murasaki);font-weight:600;margin-left:4px}
+.order-confirm{margin-top:24px;background:#fff;border:1px solid var(--murasaki);
+  padding:26px 30px;max-width:760px}
+.order-confirm-title{font-family:var(--serif);font-weight:600;color:var(--murasaki);
+  font-size:17px;letter-spacing:.06em;padding-bottom:8px}
+.order-confirm-body{font-size:14.5px;color:var(--ink)}
+.order-confirm-note{font-size:12px;color:var(--gray);padding-top:10px}
+.order-confirm-close{margin-top:16px;background:var(--murasaki);color:#fff;border:none;
+  font-family:var(--sans);font-size:12.5px;letter-spacing:.16em;
+  padding:11px 28px;cursor:pointer;transition:.3s}
+.order-confirm-close:hover{background:var(--murasaki-deep)}
+.masthead-nav{flex-wrap:wrap;row-gap:6px}
+
+@media (max-width:900px){
+  .section{padding-left:24px;padding-right:24px}
+  .about-cols{grid-template-columns:1fr;gap:20px}
+  .about-points{grid-template-columns:1fr}
+  .menu-grid{grid-template-columns:1fr;gap:22px}
+  .info-list>div{flex-direction:column;gap:4px;padding:14px 0}
+  .info-list dt{width:auto}
+  .guide-mini{max-width:none}
+  .guide-mini-img{width:52px;height:52px}
+  .order-total{padding-bottom:0}
+  .order-confirm{padding:20px 18px}
+}
+
 /* ---------- Detail pass ---------- */
 body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 ::selection{background:var(--murasaki);color:#fff}
