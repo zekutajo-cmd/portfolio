@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MINAMIKAZE CAFE — 南風カフェ</title>
+<meta name="description" content="南の風に吹かれて、島の甘さを。沖縄の架空南国カフェ「南風カフェ」。海辺のテラスで黒糖ぜんざいとちんすこう、さんぴん茶をどうぞ。南国セット ¥2,800〜。">
+<link rel="icon" href="data:image/svg+xml,<svg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'><rect%20width='64'%20height='64'%20fill='%23C5003C'/><text%20x='32'%20y='43'%20font-family='Georgia,serif'%20font-size='32'%20fill='%23ffffff'%20text-anchor='middle'>M</text></svg>">
+<meta name="theme-color" content="#C5003C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MINAMIKAZE CAFE — 南風カフェ">
+<meta property="og:description" content="南の風に吹かれて、島の甘さを。沖縄の架空南国カフェ「南風カフェ」。海辺のテラスで黒糖ぜんざいとちんすこう、さんぴん茶をどうぞ。南国セット ¥2,800〜。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-row">
+    <h1 class="masthead-logo">MINAMIKAZE CAFE</h1>
+    <span class="masthead-issue">No. 007 — OKINAWA</span>
+  </div>
+  <nav class="masthead-nav" aria-label="メインナビゲーション">
+    <a href="#sea">SEA</a><span>/</span>
+    <a href="#sweets">SWEETS</a><span>/</span>
+    <a href="#tea">TEA</a><span>/</span>
+    <a href="#order">ORDER</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <figure class="hero-photo">
+      <img src="assets/hero.jpg" alt="赤瓦の軒先とハイビスカスの向こうにエメラルドグリーンの海と白い砂浜を望むカフェテラス" width="1920" height="1280">
+    </figure>
+    <h2 class="hero-title">南の風に吹かれて、島の甘さを。</h2>
+    <p class="hero-copy">南風カフェの黒糖ぜんざい</p>
+  </section>
+
+  <!-- SEA -->
+  <section class="block" id="sea">
+    <figure class="block-photo">
+      <img src="assets/sea.jpg" alt="白い砂浜と透き通るエメラルドグリーンの海、遠くに小さな島影" loading="lazy">
+    </figure>
+    <p class="block-label">SEA — 海</p>
+    <p class="block-text">カフェの目の前には、白い砂浜と透き通る海が広がります。波の音を聞きながら、島時間をゆっくりお過ごしください。</p>
+  </section>
+
+  <!-- SWEETS -->
+  <section class="block block-right" id="sweets">
+    <figure class="block-photo">
+      <img src="assets/sweets.jpg" alt="黒糖ぜんざいのかき氷とちんすこう、マンゴーとパイナップルがのった木のトレイ" loading="lazy">
+    </figure>
+    <p class="block-label">SWEETS — 甘味</p>
+    <p class="block-text">黒糖ぜんざいのかき氷に、ちんすこうと南国フルーツを添えました。島の太陽をたっぷり浴びた甘さです。</p>
+  </section>
+
+  <!-- TEA -->
+  <section class="block block-narrow" id="tea">
+    <figure class="block-photo">
+      <img src="assets/tea.jpg" alt="琉球ガラスのグラスに注がれたさんぴん茶と小皿の黒糖" loading="lazy">
+    </figure>
+    <p class="block-label">TEA — お茶</p>
+    <p class="block-text">さんぴん茶は、ジャスミンの香りが爽やかな沖縄のお茶。黒糖をかじりながら、海を眺めるひとときをどうぞ。</p>
+  </section>
+
+  <!-- PRICE + ORDER -->
+  <section class="order" id="order">
+    <div class="guide">
+      <img class="guide-char" src="assets/mascot.png" alt="案内役のシーサー風ちびキャラ「しーまる」" width="1600" height="1600">
+      <div class="guide-bubble">
+        <p class="guide-name">しーまる</p>
+        <p class="guide-line">南風カフェの案内役さぁ。青い海と黒糖の甘さ、ゆっくり味わってねぇ。</p>
+      </div>
+    </div>
+    <p class="price">南国セット ¥2,800〜（ちんすこう・黒糖・さんぴん茶）</p>
+    <form class="order-bar" action="#order" method="get">
+      <label class="field">
+        <span>SET</span>
+        <select name="set">
+          <option value="standard" selected>南国セット</option>
+          <option value="chinsuko">ちんすこう詰め合わせ</option>
+          <option value="tea">黒糖・さんぴん茶セット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>QTY</span>
+        <select name="qty">
+          <option value="1" selected>1セット</option>
+          <option value="2">2セット</option>
+          <option value="3">3セット</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>DELIVERY</span>
+        <input type="date" name="delivery" value="2026-12-20" required>
+      </label>
+      <button type="submit" class="order-btn">注文する</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer-logo">MINAMIKAZE CAFE</p>
+  <p class="footer-copy">© 2026 MINAMIKAZE CAFE — 架空の店舗サイトです（デザイン演習）</p>
+  <p class="palette" aria-hidden="true">
+    <span class="chip chip-red"></span><span class="chip chip-white"></span>
+    <span class="palette-text">PALETTE #C5003C / #FFFFFF</span>
+  </p>
+</footer>
+
+</body>
+</html>
