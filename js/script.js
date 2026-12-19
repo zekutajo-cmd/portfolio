@@ -39,10 +39,10 @@ var WORK_DETAILS = [
   {
     cat: "WEB SITE — Portfolio",
     title: "MOGI ポートフォリオサイト",
-    lead: "このサイトです。Webデザイナー MOGI のポートフォリオとして、2027年のキーカラー「Aqua Splash」を通し色に設計しました。余白と波のモチーフで、静かで伝わるデザインという制作姿勢そのものを表現しています。",
+    lead: "このサイトです。Webデザイナー MOGI のポートフォリオとして、キーカラー「Sprout Green」を通し色に設計しました。余白と芽と根のモチーフで、静かで伝わるデザインという制作姿勢そのものを表現しています。",
     points: [
       "下のリンクから、このサイトを開けます",
-      "キーカラーは PANTONE 14-4812 Aqua Splash（#85CED1）、文字色は濃ティールで統一",
+      "キーカラーは Sprout Green（#7BC47F）、文字色は濃グリーンで統一",
       "About／Works／Skills／Services／Contact の1ページ構成で、制作実績はクリックで詳細表示",
       "スマートフォンでも崩れないレスポンシブ対応",
       "WordPress版も同じデザイン言語で構築中"
@@ -50,7 +50,7 @@ var WORK_DETAILS = [
     spec: [
       ["制作種別", "自主制作"],
       ["構成", "1ページ（About／Works／Skills／Services／Contact）"],
-      ["キーカラー", "Aqua Splash #85CED1"],
+      ["キーカラー", "Sprout Green #7BC47F"],
       ["使用ツール", "HTML ／ CSS ／ JavaScript ／ VS Code"]
     ]
   },

@@ -34,17 +34,59 @@
     <p class="lead">MOGI SEIICHI のポートフォリオです。まだ何者でもない僕ですが、デザインで一人でも多くの人を笑顔にできるよう、情報整理と余白の設計を磨いています。デザインカンプからコーディング、WordPress構築まで一貫して行います。</p>
     <div class="meta">
       <span class="swatch"></span>
-      <span>KEY COLOR — PANTONE 14-4812 Aqua Splash ／ Color of the Year 2027</span>
+      <span>KEY COLOR — Sprout Green</span>
     </div>
   </div>
   <div class="hero-art">
-    <svg viewBox="0 0 1440 340" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M0,190 C240,120 420,250 720,190 C1020,130 1200,240 1440,170 L1440,340 L0,340 Z" fill="#D8EFEF"/>
-      <path d="M0,240 C260,180 480,290 760,240 C1040,190 1220,280 1440,225 L1440,340 L0,340 Z" fill="#A9DCDE"/>
-      <path d="M0,285 C280,240 520,320 800,285 C1080,250 1240,315 1440,275 L1440,340 L0,340 Z" fill="#85CED1"/>
-      <circle cx="1180" cy="80" r="46" fill="#85CED1" opacity="0.35"/>
-      <circle cx="1262" cy="128" r="18" fill="#5FB4B9" opacity="0.35"/>
-      <circle cx="180" cy="70" r="12" fill="#5FB4B9" opacity="0.3"/>
+    <!-- PC用：葉・太陽・芽が歪まないよう比率を固定（slice） -->
+    <svg class="art-pc" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="芽と根のモチーフ">
+      <defs>
+        <clipPath id="pc-leaf"><path d="M1050,152 C1078,112 1114,92 1152,94 C1146,134 1112,158 1076,160 C1062,160 1053,157 1050,152 Z"/></clipPath>
+      </defs>
+      <circle cx="1280" cy="70" r="58" fill="#F2C94C" opacity="0.16"/>
+      <circle cx="1280" cy="70" r="38" fill="#F2C94C" opacity="0.5"/>
+      <path d="M0,214 C360,196 720,222 1080,208 C1260,201 1360,212 1440,206 L1440,360 L0,360 Z" fill="#E2F2DC"/>
+      <path d="M0,250 C300,240 700,252 960,244 C1000,240 1020,224 1050,224 C1080,224 1100,240 1140,244 C1260,250 1360,246 1440,242 L1440,360 L0,360 Z" fill="#7BC47F"/>
+      <path d="M0,302 C180,292 340,306 520,296 C700,287 860,304 1040,295 C1200,287 1330,300 1440,293 L1440,360 L0,360 Z" fill="#58B368" opacity="0.55"/>
+      <!-- 根：下方向へ伸び、Worksへ視線を誘導する（左右非対称） -->
+      <path d="M1050,230 C1048,268 1052,310 1048,360" stroke="#2F7A48" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <path d="M1050,248 C1018,268 990,278 958,284 M1050,262 C1076,280 1098,288 1122,292 M1049,284 C1026,306 1006,318 982,330 M1050,296 C1068,312 1084,320 1104,326 M1048,318 C1032,334 1018,344 1000,352 M1049,330 C1060,342 1072,350 1086,356" stroke="#2F7A48" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M998,282 C986,294 974,302 960,308 M1098,288 C1108,298 1118,304 1130,308 M1024,312 C1014,324 1004,332 990,338 M1038,300 C1028,312 1020,322 1014,332 M1082,320 C1090,330 1098,336 1108,340 M1046,340 C1038,350 1030,356 1020,360" stroke="#2F7A48" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.6"/>
+      <circle cx="1043" cy="330" r="2.4" fill="#EAF6E3" opacity="0.5"/>
+      <circle cx="1053" cy="348" r="1.9" fill="#EAF6E3" opacity="0.4"/>
+      <!-- 茎と葉（1枚葉・葉脈つき） -->
+      <path d="M1050,228 C1050,202 1052,178 1050,154" stroke="#2F7A48" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <path d="M1050,152 C1078,112 1114,92 1152,94 C1146,134 1112,158 1076,160 C1062,160 1053,157 1050,152 Z" fill="#3E8E5A"/>
+      <g clip-path="url(#pc-leaf)">
+        <path d="M1056,153 C1086,132 1118,112 1148,97" stroke="#256B3E" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <path d="M1086,132 C1090,122 1096,114 1104,108 M1112,116 C1117,108 1124,101 1133,97 M1088,136 C1094,143 1102,149 1111,152 M1114,120 C1120,127 1129,132 1139,134" stroke="#256B3E" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.55"/>
+      </g>
+      <circle cx="150" cy="90" r="8" fill="#58B368" opacity="0.25"/>
+      <circle cx="205" cy="128" r="5" fill="#58B368" opacity="0.2"/>
+    </svg>
+    <!-- モバイル用：横圧縮を避けるため専用SVGに分離 -->
+    <svg class="art-mobile" viewBox="0 0 390 360" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="芽と根のモチーフ">
+      <defs>
+        <clipPath id="m-leaf"><path d="M228,168 C250,140 278,128 306,132 C301,160 274,178 248,177 C237,176 230,173 228,168 Z"/></clipPath>
+      </defs>
+      <circle cx="322" cy="64" r="46" fill="#F2C94C" opacity="0.16"/>
+      <circle cx="322" cy="64" r="30" fill="#F2C94C" opacity="0.5"/>
+      <path d="M0,220 C120,208 260,224 390,214 L390,360 L0,360 Z" fill="#E2F2DC"/>
+      <path d="M0,256 C90,248 150,252 190,246 C205,242 212,232 228,232 C244,232 252,242 268,246 C310,252 350,250 390,247 L390,360 L0,360 Z" fill="#7BC47F"/>
+      <path d="M0,308 C60,300 120,310 185,301 C250,293 320,307 390,300 L390,360 L0,360 Z" fill="#58B368" opacity="0.55"/>
+      <path d="M228,238 C226,272 230,312 227,360" stroke="#2F7A48" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+      <path d="M228,256 C202,274 180,282 154,288 M228,268 C250,284 268,291 288,295 M227,292 C208,310 194,320 174,330 M228,302 C244,316 256,323 272,328 M227,324 C214,336 202,345 188,352 M228,334 C238,344 248,351 260,356" stroke="#2F7A48" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+      <path d="M188,284 C180,293 172,299 160,303 M262,291 C270,299 278,304 288,307 M202,316 C194,325 186,331 176,335 M216,306 C208,316 202,324 196,333 M252,322 C260,330 268,335 278,338" stroke="#2F7A48" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.6"/>
+      <circle cx="222" cy="332" r="2.2" fill="#EAF6E3" opacity="0.5"/>
+      <circle cx="231" cy="350" r="1.8" fill="#EAF6E3" opacity="0.4"/>
+      <path d="M228,236 C228,212 229,192 228,170" stroke="#2F7A48" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <path d="M228,168 C250,140 278,128 306,132 C301,160 274,178 248,177 C237,176 230,173 228,168 Z" fill="#3E8E5A"/>
+      <g clip-path="url(#m-leaf)">
+        <path d="M233,169 C256,153 280,141 302,135" stroke="#256B3E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+        <path d="M256,153 C260,145 265,139 272,134 M278,142 C283,135 289,130 297,127 M258,157 C264,163 271,168 279,170 M280,146 C286,152 293,156 301,158" stroke="#256B3E" stroke-width="1.8" stroke-linecap="round" fill="none" opacity="0.55"/>
+      </g>
+      <circle cx="52" cy="96" r="6" fill="#58B368" opacity="0.25"/>
+      <circle cx="92" cy="126" r="4" fill="#58B368" opacity="0.2"/>
     </svg>
   </div>
 </div>
@@ -61,12 +103,19 @@
     </div>
     <div class="about-grid">
       <div class="about-visual">
-        <svg viewBox="0 0 420 520" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M0,330 C90,280 160,370 250,330 C320,300 370,350 420,320 L420,520 L0,520 Z" fill="#FFFFFF" opacity="0.22"/>
-          <path d="M0,390 C100,345 180,425 270,390 C340,362 380,405 420,382 L420,520 L0,520 Z" fill="#FFFFFF" opacity="0.28"/>
-          <circle cx="318" cy="120" r="52" fill="#FFFFFF" opacity="0.3"/>
-          <circle cx="86" cy="180" r="20" fill="#FFFFFF" opacity="0.35"/>
-          <circle cx="130" cy="128" r="9" fill="#FFFFFF" opacity="0.5"/>
+        <svg viewBox="0 0 420 520" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <clipPath id="a-leaf"><path d="M210,312 C230,288 252,277 272,282 C266,306 242,320 222,318 C215,317 211,315 210,312 Z"/></clipPath>
+          </defs>
+          <circle cx="322" cy="108" r="40" fill="#F2C94C" opacity="0.5"/>
+          <path d="M0,360 C90,315 170,395 260,358 C330,330 375,375 420,350 L420,520 L0,520 Z" fill="#FFFFFF" opacity="0.22"/>
+          <path d="M0,420 C100,380 185,455 275,420 C345,392 380,432 420,410 L420,520 L0,520 Z" fill="#FFFFFF" opacity="0.3"/>
+          <path d="M210,408 C210,368 211,338 210,314" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.85"/>
+          <path d="M210,312 C230,288 252,277 272,282 C266,306 242,320 222,318 C215,317 211,315 210,312 Z" fill="#FFFFFF" opacity="0.95"/>
+          <g clip-path="url(#a-leaf)">
+            <path d="M214,313 C232,300 250,290 268,285" stroke="#58B368" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.7"/>
+            <path d="M232,300 C237,293 243,288 250,284 M250,291 C256,285 262,281 269,279 M234,304 C241,309 249,313 258,314" stroke="#58B368" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.55"/>
+          </g>
         </svg>
         <div class="cap">MOGI — WEB DESIGNER</div>
       </div>
@@ -79,7 +128,7 @@
           <div class="row"><dt>FIELD</dt><dd>Webデザイン ／ コーディング</dd></div>
           <div class="row"><dt>STATUS</dt><dd>職業訓練校でWebデザインを学習中（2027年2月修了予定）</dd></div>
           <div class="row"><dt>TOOLS</dt><dd>HTML・CSS ／ WordPress ／ Figma ／ Illustrator ／ Photoshop ／ VS Code</dd></div>
-          <div class="row"><dt>KEY COLOR</dt><dd>PANTONE 14-4812 Aqua Splash</dd></div>
+          <div class="row"><dt>KEY COLOR</dt><dd>Sprout Green</dd></div>
         </dl>
       </div>
     </div>
@@ -132,7 +181,7 @@
         <div class="body">
           <div class="cat">WEB SITE — Portfolio</div>
           <h3>MOGI ポートフォリオサイト</h3>
-          <p>このサイトです。2027年のキーカラー「Aqua Splash」を通し色に、余白と波のモチーフで統一したポートフォリオ。WordPress版も同デザインで構築しています。</p>
+          <p>このサイトです。キーカラー「Sprout Green」を通し色に、余白と芽と根のモチーフで統一したポートフォリオ。WordPress版も同デザインで構築しています。</p>
           <div class="tags"><span>HTML / CSS</span><span>WordPress</span><span>自主制作</span></div>
         </div>
       </article>
@@ -243,21 +292,21 @@
       <div class="ss-col" id="services">
         <h3>SERVICES</h3>
         <div class="svc">
-          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="#2E7D84" stroke-width="1.5"/><path d="M3 9h18" stroke="#2E7D84" stroke-width="1.5"/><path d="M9 21h6" stroke="#2E7D84" stroke-width="1.5"/></svg></div>
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="#3E8E5A" stroke-width="1.5"/><path d="M3 9h18" stroke="#3E8E5A" stroke-width="1.5"/><path d="M9 21h6" stroke="#3E8E5A" stroke-width="1.5"/></svg></div>
           <div>
             <h4>Webサイト制作</h4>
             <p>デザインカンプの作成からコーディングまで。余白を活かした、情報の伝わるサイトを制作します。</p>
           </div>
         </div>
         <div class="svc">
-          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="#2E7D84" stroke-width="1.5"/><path d="M3.5 12h17M12 3.5c2.6 2.3 3.9 5.2 3.9 8.5s-1.3 6.2-3.9 8.5c-2.6-2.3-3.9-5.2-3.9-8.5s1.3-6.2 3.9-8.5z" stroke="#2E7D84" stroke-width="1.5"/></svg></div>
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="#3E8E5A" stroke-width="1.5"/><path d="M3.5 12h17M12 3.5c2.6 2.3 3.9 5.2 3.9 8.5s-1.3 6.2-3.9 8.5c-2.6-2.3-3.9-5.2-3.9-8.5s1.3-6.2 3.9-8.5z" stroke="#3E8E5A" stroke-width="1.5"/></svg></div>
           <div>
             <h4>WordPress構築</h4>
             <p>テーマのカスタマイズとサイト構築。お知らせやメニューなど、運用で更新する部分を使いやすく設計します。</p>
           </div>
         </div>
         <div class="svc">
-          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#2E7D84" stroke-width="1.5"/><circle cx="9" cy="11" r="1.8" stroke="#2E7D84" stroke-width="1.5"/><path d="M4 18l5-4 4 3 3-2 4 3" stroke="#2E7D84" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#3E8E5A" stroke-width="1.5"/><circle cx="9" cy="11" r="1.8" stroke="#3E8E5A" stroke-width="1.5"/><path d="M4 18l5-4 4 3 3-2 4 3" stroke="#3E8E5A" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
           <div>
             <h4>バナー・グラフィック</h4>
             <p>SNS告知バナーや名刺などのグラフィック制作。媒体のサイズや用途に合わせて展開します。</p>
@@ -276,9 +325,20 @@
     <p>Webサイト制作のご依頼・ご相談を受け付けています。<br>まずはお気軽にお問い合わせください。</p>
     <a class="btn" href="mailto:zekutajo@gmail.com">メールでお問い合わせ</a>
   </div>
-  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0,50 C240,20 480,75 720,50 C960,25 1200,70 1440,42 L1440,90 L0,90 Z" fill="#85CED1" opacity="0.5"/>
-    <path d="M0,68 C260,44 520,84 780,66 C1040,48 1240,80 1440,62 L1440,90 L0,90 Z" fill="#5FB4B9" opacity="0.45"/>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="芽と根のモチーフ">
+    <defs>
+      <clipPath id="c-leaf"><path d="M720,40 C732,26 746,20 758,22 C756,36 744,45 732,45 C726,45 721,43 720,40 Z"/></clipPath>
+    </defs>
+    <circle cx="796" cy="20" r="11" fill="#F2C94C" opacity="0.55"/>
+    <path d="M0,55 C320,20 560,75 860,48 C1120,26 1280,62 1440,42 L1440,90 L0,90 Z" fill="#B7DFB0"/>
+    <path d="M0,72 C340,45 600,85 900,66 C1160,50 1300,78 1440,62 L1440,90 L0,90 Z" fill="#7BC47F"/>
+    <path d="M720,70 C718,78 719,84 718,90 M720,76 C713,80 707,82 701,84 M720,79 C727,83 732,85 738,86" stroke="#2F7A48" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    <path d="M720,70 C720,60 721,50 720,42" stroke="#2F7A48" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M720,40 C732,26 746,20 758,22 C756,36 744,45 732,45 C726,45 721,43 720,40 Z" fill="#3E8E5A"/>
+    <g clip-path="url(#c-leaf)">
+      <path d="M723,41 C733,34 744,28 755,24" stroke="#256B3E" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+      <path d="M734,33 C737,29 741,26 745,24 M736,36 C740,39 744,41 749,42" stroke="#256B3E" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.55"/>
+    </g>
   </svg>
 </div>
 
@@ -299,7 +359,7 @@
   </div>
   <div class="foot-bottom">
     <span>© 2026 MOGI</span>
-    <span>KEY COLOR — PANTONE 14-4812 Aqua Splash</span>
+    <span>KEY COLOR — Sprout Green</span>
   </div>
 </footer>
 
