@@ -98,3 +98,7 @@ section[id]{scroll-margin-top:24px}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
+
+/* 架空サイト注記（フッター） */
+.footer-note{font-size:11px;color:var(--gray);padding-top:6px;line-height:1.7}
+@media (min-width:901px){.footer .palette{transform:translateY(-25px)}}

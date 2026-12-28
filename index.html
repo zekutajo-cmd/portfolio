@@ -4,33 +4,37 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MOGI SEIICHI — Portfolio</title>
-<meta name="description" content="MOGI SEIICHI のポートフォリオ。ちっぽけな僕の、大きな夢。デザインカンプからコーディング、WordPress構築まで一貫して行います。">
+<meta name="description" content="MOGI SEIICHI のポートフォリオ。ちっぽけな僕の、大きな夢。Webデザイナー志望。デザインカンプ・コーディング・WordPress構築。北海道札幌市。職業訓練修了予定2027年2月。">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<!-- Header -->
 <header>
   <div class="logo">
     <span class="name">My Portfolio</span>
     <span class="dot"></span>
-    <span class="role">WEB DESIGNER</span>
+    <span class="role">PORTFOLIO</span>
   </div>
   <nav>
-    <a href="#about">About</a>
     <a href="#works">Works</a>
+    <a href="#about">Profile</a>
     <a href="#skills">Skills</a>
-    <a href="#services">Services</a>
     <a href="#contact" class="cta">Contact</a>
   </nav>
 </header>
 
-<!-- Hero -->
 <div class="hero">
   <div class="scroll">SCROLL</div>
   <div class="wrap hero-inner">
     <div class="kicker">PORTFOLIO — MOGI SEIICHI</div>
     <h1>ちっぽけな僕の、<br><span class="aqua">大きな夢</span>。</h1>
+    <ul class="fv-info">
+      <li>MOGI SEIICHI</li>
+      <li>Webデザイナー志望</li>
+      <li>デザインカンプ・コーディング・WordPress構築</li>
+      <li>北海道札幌市</li>
+      <li>職業訓練修了予定2027年2月</li>
+    </ul>
     <p class="lead">MOGI SEIICHI のポートフォリオです。まだ何者でもない僕ですが、デザインで一人でも多くの人を笑顔にできるよう、情報整理と余白の設計を磨いています。デザインカンプからコーディング、WordPress構築まで一貫して行います。</p>
     <div class="meta">
       <span class="swatch"></span>
@@ -91,12 +95,132 @@
   </div>
 </div>
 
-<!-- About -->
+<section class="works" id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="en">WORKS</div>
+        <h2>制作作品</h2>
+      </div>
+      <p class="note">職業訓練の課題と自主制作です。<br>一つひとつが、夢への一歩です。</p>
+    </div>
+    <p class="works-count">掲載は全8件です。シリーズは1件として数えています。内訳は、Webサイト6件（単独3件＋シリーズ3件＝実サイト25件）と、グラフィック2件（バナー10点・名刺7種）です。各作品のリンクから、実際のページや原寸画像を開けます。架空の企業・店舗・イベントを題材にした作品は、その旨を制作区分に明記しています。</p>
+
+    <h3 class="works-sub">代表作<span>FEATURED WORKS 01–03</span></h3>
+    <article class="work featured">
+        <div class="thumb"><img src="img/thumbs/work-01.jpg" alt="ノエルマーケット2026 サイトのトップ画面" loading="lazy"><span class="no">01</span></div>
+        <div class="body">
+          <div class="cat">WEB SITE — WordPress</div>
+          <h3>ノエルマーケット2026</h3>
+          <p class="lead">架空のクリスマスイベントの特設サイト（全7ページ）。来場者が開催情報・出店・スケジュールを迷わず確認できるよう、情報の順番を設計し、デザインカンプからWordPress構築まで一貫して制作しました。</p>
+          <p class="aim"><span>目的</span>開催情報・出店・スケジュールを、来場者が迷わず確認できること。</p>
+          <p class="aim"><span>工夫</span>深緑とゴールドで世界観を統一し、店舗数やイルミネーションの数など、規模感が伝わる数字の情報帯を置きました。装飾はWordPressの標準ブロックで再現しています。</p>
+          <dl class="work-meta"><div class="row"><dt>制作区分</dt><dd>訓練課題（架空イベント）</dd></div><div class="row"><dt>担当範囲</dt><dd>デザインカンプ作成／WordPress構築</dd></div><div class="row"><dt>使用ツール</dt><dd>WordPress／Figma／Illustrator／Photoshop</dd></div><div class="row"><dt>制作期間</dt><dd>—</dd></div></dl>
+          <ul class="work-links"><li><a href="sites/noel/index.html" target="_blank" rel="noopener">ノエルマーケット2026（全7ページ）<span aria-hidden="true"> ↗</span></a></li></ul>
+          <button type="button" class="more-btn" data-work="0">詳しく見る</button>
+        </div>
+      </article>
+<article class="work featured">
+        <div class="thumb"><img src="img/thumbs/work-04.jpg" alt="架空企業サイト シリーズの代表4サイトの画面" loading="lazy"><span class="no">02</span></div>
+        <div class="body">
+          <div class="cat">WEB SITE — Design Practice</div>
+          <h3>架空企業サイト シリーズ</h3>
+          <p class="lead">業種の異なる架空企業のサイト全8件。WordPressのカスタムテーマ開発4件と、HTML／CSSの静的コーディング4件で構成しています。すべて自主制作のコンセプトデザインで、各サイトに架空サイトである旨を明記しています。</p>
+          <p class="aim"><span>目的</span>業種ごとに「誰に、何を、どの順番で伝えるか」を変えて設計できることを示すこと。</p>
+          <p class="aim"><span>工夫</span>WordPress 4件ではカスタム投稿タイプやカテゴリ運用まで実装し、静的4件では業種ごとに配色・タイポグラフィ・写真の使い方を変えました。画像はオリジナル生成またはCSS／SVG表現です。</p>
+          <dl class="work-meta"><div class="row"><dt>制作区分</dt><dd>自主制作（架空案件）</dd></div><div class="row"><dt>担当範囲</dt><dd>企画・情報設計・デザイン・コーディング／WordPressカスタムテーマ構築</dd></div><div class="row"><dt>使用ツール</dt><dd>HTML／CSS／JavaScript／WordPress／Figma／Illustrator／Photoshop</dd></div><div class="row"><dt>制作期間</dt><dd>—</dd></div></dl>
+          <ul class="work-links"><li><a href="sites/kisumisha/index.html" target="_blank" rel="noopener">木澄舎工務店（WordPress版・ページ一覧）<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/soyotsuki/index.html" target="_blank" rel="noopener">そよつき歯科クリニック（WordPress版・ページ一覧）<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/mellownest/index.html" target="_blank" rel="noopener">MELLOW NEST CAFE（WordPress版・ページ一覧）<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/sourei/index.html" target="_blank" rel="noopener">蒼嶺精密工業（WordPress版・ページ一覧）<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/lumeve/index.html" target="_blank" rel="noopener">LUMÉVE hair<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/yuiritsu/index.html" target="_blank" rel="noopener">結律税理士事務所<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/kurashinote/index.html" target="_blank" rel="noopener">KURASHI NOTE<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/axolia/index.html" target="_blank" rel="noopener">AXOLIA<span aria-hidden="true"> ↗</span></a></li></ul>
+          <button type="button" class="more-btn" data-work="1">詳しく見る</button>
+        </div>
+      </article>
+<article class="work featured">
+        <div class="thumb"><img src="img/thumbs/work-09.jpg" alt="県旗シリーズの代表4サイトの画面" loading="lazy"><span class="no">03</span></div>
+        <div class="body">
+          <div class="cat">WEB SITE — Design Practice</div>
+          <h3>県旗シリーズ</h3>
+          <p class="lead">7都道府県の県旗の配色をテーマに、各県の特産・名物から架空の店舗サイトを企画したシリーズ（全7件）。配色は推測で決めず、各県旗の公式仕様を確認して設計しました。</p>
+          <p class="aim"><span>目的</span>県旗の色を、根拠のある配色として店舗サイトの世界観へ展開すること。</p>
+          <p class="aim"><span>工夫</span>告示・公式ページで定められた色を確認して配色を決め、県旗・県章の図柄そのものは使わず配色テーマのみを採用。各サイトに特産と県旗の色をモチーフにした案内役のちびキャラを置きました。</p>
+          <dl class="work-meta"><div class="row"><dt>制作区分</dt><dd>自主制作（架空案件）</dd></div><div class="row"><dt>担当範囲</dt><dd>企画・配色設計・コーディング</dd></div><div class="row"><dt>使用ツール</dt><dd>HTML／CSS／Illustrator／Photoshop</dd></div><div class="row"><dt>制作期間</dt><dd>—</dd></div></dl>
+          <ul class="work-links"><li><a href="sites/pref-flags/hokkaido/index.html" target="_blank" rel="noopener">北海道 — 七つ星牧場<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/pref-flags/shizuoka/index.html" target="_blank" rel="noopener">静岡 — 駿河茶寮<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/pref-flags/ibaraki/index.html" target="_blank" rel="noopener">茨城 — 常陸納豆工房<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/pref-flags/saitama/index.html" target="_blank" rel="noopener">埼玉 — 武蔵野うどん工房<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/pref-flags/tokyo/index.html" target="_blank" rel="noopener">東京 — 銀座パン工房<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/pref-flags/kyoto/index.html" target="_blank" rel="noopener">京都 — 京町家カフェ<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/pref-flags/okinawa/index.html" target="_blank" rel="noopener">沖縄 — 南風カフェ<span aria-hidden="true"> ↗</span></a></li></ul>
+          <button type="button" class="more-btn" data-work="2">詳しく見る</button>
+        </div>
+      </article>
+
+    <h3 class="works-sub">その他の作品<span>WORKS 04–08</span></h3>
+    <article class="work rest">
+        <div class="thumb"><img src="img/thumbs/work-02.jpg" alt="ベーカリーカフェ 麦の実 サイトのトップ画面" loading="lazy"><span class="no">04</span></div>
+        <div class="body">
+          <div class="cat">WEB SITE — WordPress</div>
+          <h3>ベーカリーカフェ 麦の実</h3>
+          <p class="lead">架空のカフェ・ベーカリーの店舗サイト。固定ページ5ページとお知らせ4件で構成し、メニューやお知らせを更新しやすい形に整理してWordPressで構築しました。</p>
+          <p class="aim"><span>目的</span>店舗に必要な情報と、日々のお知らせ更新のしやすさを両立すること。</p>
+          <p class="aim"><span>工夫</span>クリーム・ブラウン・テラコッタの3色で温かみを統一し、更新する部分と固定する部分を分けて構成しました。</p>
+          <dl class="work-meta"><div class="row"><dt>制作区分</dt><dd>訓練課題（架空店舗）</dd></div><div class="row"><dt>担当範囲</dt><dd>構成設計／WordPress構築</dd></div><div class="row"><dt>使用ツール</dt><dd>WordPress／Figma／Photoshop</dd></div><div class="row"><dt>制作期間</dt><dd>—</dd></div></dl>
+          <ul class="work-links"><li><a href="sites/mugi/index.html" target="_blank" rel="noopener">ベーカリーカフェ 麦の実<span aria-hidden="true"> ↗</span></a></li></ul>
+          <button type="button" class="more-btn" data-work="3">詳しく見る</button>
+        </div>
+      </article>
+<article class="work rest">
+        <div class="thumb"><img src="img/thumbs/work-07.jpg" alt="世界の国サイト シリーズの代表4サイトの画面" loading="lazy"><span class="no">05</span></div>
+        <div class="body">
+          <div class="cat">WEB SITE — Design Practice</div>
+          <h3>世界の国サイト シリーズ</h3>
+          <p class="lead">7か国をテーマに、各国の文化や産業から架空の企業・店舗サイトを企画したシリーズ（全7件）。</p>
+          <p class="aim"><span>目的</span>国ごとに、その土地らしい産業を1つ選び、世界観を丸ごと変えて設計すること。</p>
+          <p class="aim"><span>工夫</span>配色・写真・タイポグラフィを国ごとに切り替え、画像はすべてオリジナル生成で統一しました。</p>
+          <dl class="work-meta"><div class="row"><dt>制作区分</dt><dd>自主制作（架空案件）</dd></div><div class="row"><dt>担当範囲</dt><dd>企画・デザイン・コーディング</dd></div><div class="row"><dt>使用ツール</dt><dd>HTML／CSS／Illustrator／Photoshop</dd></div><div class="row"><dt>制作期間</dt><dd>—</dd></div></dl>
+          <ul class="work-links"><li><a href="sites/flags/italy/index.html" target="_blank" rel="noopener">イタリア — OLIO VERDE<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/france/index.html" target="_blank" rel="noopener">フランス — MAISON LUMIÈRE<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/germany/index.html" target="_blank" rel="noopener">ドイツ — VEKTOR PRÄZISION<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/greece/index.html" target="_blank" rel="noopener">ギリシャ — THALASSA<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/finland/index.html" target="_blank" rel="noopener">フィンランド — PUU &amp; LÖYLY<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/brazil/index.html" target="_blank" rel="noopener">ブラジル — CAFÉ SOLAR<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/palestine/index.html" target="_blank" rel="noopener">パレスチナ — BETHLEHEM CRAFT<span aria-hidden="true"> ↗</span></a></li></ul>
+          <button type="button" class="more-btn" data-work="4">詳しく見る</button>
+        </div>
+      </article>
+<article class="work rest">
+        <div class="thumb"><img src="img/thumbs/work-05.jpg" alt="バナーデザインの代表4点" loading="lazy"><span class="no">06</span></div>
+        <div class="body">
+          <div class="cat">GRAPHIC — Banner</div>
+          <h3>バナーデザイン 10点</h3>
+          <p class="lead">告知・キャンペーン用バナー10点。サイズや媒体が変わっても印象がぶれないよう、色とタイポグラフィのルールをそろえて展開しています。</p>
+          <p class="aim"><span>目的</span>掲載サイズや媒体が変わっても、ブランドの印象と視認性を保つこと。</p>
+          <p class="aim"><span>工夫</span>全10点を同一のデザインルール（色・タイポグラフィ・余白）で統一し、横長・正方形・縦長までサイズ展開しました。</p>
+          <dl class="work-meta"><div class="row"><dt>制作区分</dt><dd>自主制作（架空ブランド）</dd></div><div class="row"><dt>担当範囲</dt><dd>デザイン</dd></div><div class="row"><dt>使用ツール</dt><dd>Illustrator／Photoshop</dd></div><div class="row"><dt>制作期間</dt><dd>—</dd></div></dl>
+          <p class="gallery-note">詳細を開くと、全点をギャラリーで確認できます（画像クリックで原寸表示）。</p>
+          <button type="button" class="more-btn" data-work="5">詳しく見る</button>
+        </div>
+      </article>
+<article class="work rest">
+        <div class="thumb"><img src="img/thumbs/work-06.jpg" alt="名刺デザインの代表4種" loading="lazy"><span class="no">07</span></div>
+        <div class="body">
+          <div class="cat">GRAPHIC — Branding</div>
+          <h3>名刺デザイン 7種</h3>
+          <p class="lead">架空の企業・スタジオ向けの名刺デザイン全7種（両面）。シンプルなビジネス名刺から水彩アート全面の名刺、ポップなレイアウトまで、業種のトーンに合わせて作り分けています。</p>
+          <p class="aim"><span>目的</span>業種のトーンに合わせて、名刺の印象を作り分けること。</p>
+          <p class="aim"><span>工夫</span>表面は情報面、裏面はロゴ・イラスト面と役割を分け、余白と罫線の案から水彩全面の案まで振り幅を持たせました。</p>
+          <dl class="work-meta"><div class="row"><dt>制作区分</dt><dd>自主制作（架空企業・スタジオ）</dd></div><div class="row"><dt>担当範囲</dt><dd>デザイン（両面）</dd></div><div class="row"><dt>使用ツール</dt><dd>Illustrator／Photoshop</dd></div><div class="row"><dt>制作期間</dt><dd>—</dd></div></dl>
+          <p class="gallery-note">詳細を開くと、全点をギャラリーで確認できます（画像クリックで原寸表示）。</p>
+          <button type="button" class="more-btn" data-work="6">詳しく見る</button>
+        </div>
+      </article>
+<article class="work rest">
+        <div class="thumb"><img src="img/thumbs/work-03.jpg" alt="MOGI ポートフォリオサイトのトップ画面" loading="lazy"><span class="no">08</span></div>
+        <div class="body">
+          <div class="cat">WEB SITE — Portfolio</div>
+          <h3>MOGI ポートフォリオサイト</h3>
+          <p class="lead">このサイトです。キーカラー「Sprout Green」を通し色に、余白と芽と根のモチーフで統一したポートフォリオです。</p>
+          <p class="aim"><span>目的</span>採用担当者が、代表作から作品一覧、プロフィール、連絡先まで迷わず辿れること。</p>
+          <p class="aim"><span>工夫</span>代表作3点を前へ置き、各作品から実際のページへ直接接続。スマートフォンでも崩れないレスポンシブ対応にしています。</p>
+          <dl class="work-meta"><div class="row"><dt>制作区分</dt><dd>自主制作</dd></div><div class="row"><dt>担当範囲</dt><dd>デザイン・コーディング</dd></div><div class="row"><dt>使用ツール</dt><dd>HTML／CSS／JavaScript／VS Code</dd></div><div class="row"><dt>制作期間</dt><dd>—</dd></div></dl>
+          <ul class="work-links"><li><a href="index.html" target="_blank" rel="noopener">MOGI ポートフォリオサイト（このページ）<span aria-hidden="true"> ↗</span></a></li></ul>
+          <button type="button" class="more-btn" data-work="7">詳しく見る</button>
+        </div>
+      </article>
+  </div>
+</section>
+
 <section class="about" id="about">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="en">ABOUT</div>
+        <div class="en">PROFILE</div>
         <h2>プロフィール</h2>
       </div>
       <p class="note">「まだ何者でもない。<br>だから、一つずつ積み上げる。」</p>
@@ -117,215 +241,56 @@
             <path d="M232,300 C237,293 243,288 250,284 M250,291 C256,285 262,281 269,279 M234,304 C241,309 249,313 258,314" stroke="#58B368" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.55"/>
           </g>
         </svg>
-        <div class="cap">MOGI SEIICHI — WEB DESIGNER</div>
+        <div class="cap">MOGI SEIICHI — WEBデザイナー志望</div>
       </div>
       <div class="about-text">
         <h3>まだ何者でもない。<br>だから、一つずつ積み上げる。</h3>
-        <p>MOGI SEIICHI です。Webデザイナーを目指して職業訓練で学びながら、デザインカンプの作成からコーディング、WordPress構築までを一貫して行えるよう、一つずつ技術を積み上げています。2026年12月、サーティファイ Webクリエイター能力認定試験 エキスパートに合格しました。</p>
+        <p>MOGI SEIICHI です。Webデザイナーを目指して職業訓練で学びながら、デザインカンプの作成からコーディング、WordPress構築までを一貫して行えるよう、一つずつ技術を積み上げています。2027年2月に職業訓練を修了する予定です。</p>
         <p>制作では『これができたら、何人のお客様を笑顔にできるか』を起点に、情報を整理して伝わる順番を設計します。まだ駆け出しですが、デザインカンプと実装の両方を行き来できることが今の強みです。</p>
         <dl class="about-facts">
           <div class="row"><dt>NAME</dt><dd>MOGI SEIICHI</dd></div>
-          <div class="row"><dt>FIELD</dt><dd>Webデザイン ／ コーディング</dd></div>
-          <div class="row"><dt>STATUS</dt><dd>職業訓練校でWebデザインを学習中（2027年2月修了予定）</dd></div>
-          <div class="row"><dt>QUALIFICATION</dt><dd>サーティファイ Webクリエイター能力認定試験 エキスパート合格（2026年12月）</dd></div>
-          <div class="row"><dt>TOOLS</dt><dd>HTML・CSS ／ WordPress ／ Figma ／ Illustrator ／ Photoshop ／ VS Code</dd></div>
-          <div class="row"><dt>GOAL</dt><dd>デザインで一人でも多くの人を笑顔にすること</dd></div>
-          <div class="row"><dt>KEY COLOR</dt><dd>Sprout Green</dd></div>
+          <div class="row"><dt>FIELD</dt><dd>Webデザイン／コーディング</dd></div>
+          <div class="row"><dt>BASE</dt><dd>北海道札幌市</dd></div>
+          <div class="row"><dt>STATUS</dt><dd>職業訓練でWebデザインを学習中（2027年2月修了予定）</dd></div>
+          <div class="row"><dt>QUALIFICATION</dt><dd>サーティファイ Webクリエイター能力認定試験 HTML5エキスパート合格</dd></div>
+          <div class="row"><dt>TOOLS</dt><dd>HTML・CSS／WordPress／Figma／Illustrator／Photoshop／VS Code</dd></div>
         </dl>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Works -->
-<section class="works" id="works">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="en">WORKS</div>
-        <h2>制作実績</h2>
-      </div>
-      <p class="note">職業訓練の課題と自主制作です。<br>一つひとつが、夢への一歩です。</p>
-    </div>
-    <div class="works-grid">
-
-      <article class="card">
-        <div class="thumb">
-          <img src="img/thumbs/work-01.jpg" alt="ノエルマーケット2026 サイトのトップ画面">
-          <span class="no">01</span>
-        </div>
-        <div class="body">
-          <div class="cat">WEB SITE — WordPress</div>
-          <h3>ノエルマーケット2026</h3>
-          <p>クリスマスイベントの特設サイト（全7ページ）。デザインカンプをもとに、WordPressのテーマ「Twenty Twenty-Five」で構築。深緑とゴールドの配色で世界観を統一しました。</p>
-          <div class="tags"><span>WordPress</span><span>デザインカンプ</span><span>学校課題</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="thumb">
-          <img src="img/thumbs/work-02.jpg" alt="ベーカリーカフェ 麦の実 サイトのトップ画面">
-          <span class="no">02</span>
-        </div>
-        <div class="body">
-          <div class="cat">WEB SITE — WordPress</div>
-          <h3>ベーカリーカフェ 麦の実</h3>
-          <p>架空のカフェ・ベーカリーの店舗サイト（固定ページ5＋お知らせ4件）。メニューやお知らせを更新しやすい構成で、WordPressで構築しました。</p>
-          <div class="tags"><span>WordPress</span><span>店舗サイト</span><span>学校課題</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="thumb">
-          <img src="img/thumbs/work-03.jpg" alt="MOGI ポートフォリオサイトのトップ画面">
-          <span class="no">03</span>
-        </div>
-        <div class="body">
-          <div class="cat">WEB SITE — Portfolio</div>
-          <h3>MOGI ポートフォリオサイト</h3>
-          <p>このサイトです。キーカラー「Sprout Green」を通し色に、余白と芽と根のモチーフで統一したポートフォリオ。WordPress版も同デザインで構築しています。</p>
-          <div class="tags"><span>HTML / CSS</span><span>WordPress</span><span>自主制作</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="thumb">
-          <img src="img/thumbs/work-04.jpg" alt="架空企業サイト シリーズの代表4サイトの画面">
-          <span class="no">04</span>
-        </div>
-        <div class="body">
-          <div class="cat">WEB SITE — Design Practice</div>
-          <h3>架空企業サイト シリーズ</h3>
-          <p>業種の異なる架空企業のコーポレートサイトを8件制作。情報設計と配色の考え方を、業種ごとに変えて設計する演習です。</p>
-          <div class="tags"><span>デザインカンプ</span><span>全8件</span><span>自主制作</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="thumb">
-          <img src="img/thumbs/work-05.jpg" alt="バナーデザインの代表4点">
-          <span class="no">05</span>
-        </div>
-        <div class="body">
-          <div class="cat">GRAPHIC — Banner</div>
-          <h3>バナーデザイン 10点</h3>
-          <p>告知・キャンペーン用バナーのギャラリー制作。サイズや媒体が変わっても印象がぶれないよう、色とタイポグラフィのルールをそろえています。</p>
-          <div class="tags"><span>Illustrator</span><span>Photoshop</span><span>全10点</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="thumb">
-          <img src="img/thumbs/work-06.jpg" alt="名刺デザインの代表4種">
-          <span class="no">06</span>
-        </div>
-        <div class="body">
-          <div class="cat">GRAPHIC — Branding</div>
-          <h3>名刺デザイン</h3>
-          <p>架空の企業・スタジオ向けの名刺デザイン全7種（両面）。シンプルなビジネス名刺から、水彩アート全面の名刺、ポップなレイアウトまで、業種のトーンに合わせて作り分けています。</p>
-          <div class="tags"><span>Illustrator</span><span>ブランディング</span><span>全7種</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="thumb">
-          <img src="img/thumbs/work-07.jpg" alt="世界の国サイト シリーズの代表4サイトの画面">
-          <span class="no">07</span>
-        </div>
-        <div class="body">
-          <div class="cat">WEB SITE — Design Practice</div>
-          <h3>世界の国サイト シリーズ</h3>
-          <p>7か国をテーマに、各国の文化や産業から架空の企業・店舗サイトを企画したシリーズ。国ごとに配色と写真の世界観を変えて設計しています。</p>
-          <div class="tags"><span>HTML / CSS</span><span>全7件</span><span>自主制作</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="thumb">
-          <img src="img/thumbs/work-08.jpg" alt="コラージュ作品の代表4点">
-          <span class="no">08</span>
-        </div>
-        <div class="body">
-          <div class="cat">GRAPHIC — Collage</div>
-          <h3>コラージュ作品</h3>
-          <p>Photoshopで制作したコラージュ作品7点。写真素材を切り貼りし、色と質感を重ねて1枚の世界観に仕上げる演習です。</p>
-          <div class="tags"><span>Photoshop</span><span>コラージュ</span><span>全7点</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="thumb">
-          <img src="img/thumbs/work-09.jpg" alt="県旗シリーズの代表4サイトの画面">
-          <span class="no">09</span>
-        </div>
-        <div class="body">
-          <div class="cat">WEB SITE — Design Practice</div>
-          <h3>県旗シリーズ</h3>
-          <p>7都道府県の県旗の配色をテーマに、各県の特産・名物から架空の店舗サイトを企画したシリーズ。配色は県旗の公式仕様に基づいて設計し、各サイトにオリジナルのご当地ちびキャラが案内役として登場します。</p>
-          <div class="tags"><span>HTML / CSS</span><span>全7件</span><span>自主制作</span></div>
-        </div>
-      </article>
-
-    </div>
-    <p class="foot-note">※ サムネイルは各作品の実際の画面・作品画像です。各実績の詳細はお問い合わせください。</p>
-  </div>
-</section>
-
-<!-- Skills / Services -->
 <section id="skills">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="en">SKILLS &amp; SERVICES</div>
-        <h2>できること</h2>
+        <div class="en">SKILLS &amp; QUALIFICATION</div>
+        <h2>スキル・資格</h2>
       </div>
-      <p class="note">デザインカンプから実装まで、<br>一貫して対応します。</p>
+      <p class="note">どの作品で、何に使ったかを<br>あわせて書いています。</p>
     </div>
-    <div class="ss-grid">
-      <div class="ss-col">
-        <h3>SKILLS</h3>
-        <div class="skill"><div class="row"><span>HTML / CSS</span><span class="lv">コーディング・レスポンシブ対応</span></div><div class="bar"><i style="width:25%"></i></div></div>
-        <div class="skill"><div class="row"><span>WordPress</span><span class="lv">テーマ構築・カスタマイズ</span></div><div class="bar"><i style="width:23%"></i></div></div>
-        <div class="skill"><div class="row"><span>Figma</span><span class="lv">デザインカンプ作成</span></div><div class="bar"><i style="width:22%"></i></div></div>
-        <div class="skill"><div class="row"><span>Illustrator</span><span class="lv">ロゴ・グラフィック</span></div><div class="bar"><i style="width:21.5%"></i></div></div>
-        <div class="skill"><div class="row"><span>Photoshop</span><span class="lv">画像加工・バナー</span></div><div class="bar"><i style="width:20%"></i></div></div>
-        <div class="skill"><div class="row"><span>JavaScript</span><span class="lv">基礎・読み込み実装</span></div><div class="bar"><i style="width:13.5%"></i></div></div>
-      </div>
-      <div class="ss-col" id="services">
-        <h3>SERVICES</h3>
-        <div class="svc">
-          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="#3E8E5A" stroke-width="1.5"/><path d="M3 9h18" stroke="#3E8E5A" stroke-width="1.5"/><path d="M9 21h6" stroke="#3E8E5A" stroke-width="1.5"/></svg></div>
-          <div>
-            <h4>Webサイト制作</h4>
-            <p>デザインカンプの作成からコーディングまで。見た目だけでなく、誰に何を届けるかから設計し、情報が伝わるサイトを制作します。</p>
-          </div>
-        </div>
-        <div class="svc">
-          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="#3E8E5A" stroke-width="1.5"/><path d="M3.5 12h17M12 3.5c2.6 2.3 3.9 5.2 3.9 8.5s-1.3 6.2-3.9 8.5c-2.6-2.3-3.9-5.2-3.9-8.5s1.3-6.2 3.9-8.5z" stroke="#3E8E5A" stroke-width="1.5"/></svg></div>
-          <div>
-            <h4>WordPress構築</h4>
-            <p>テーマのカスタマイズとサイト構築。お知らせやメニューなど、運用で更新する部分を使いやすく設計します。</p>
-          </div>
-        </div>
-        <div class="svc">
-          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#3E8E5A" stroke-width="1.5"/><circle cx="9" cy="11" r="1.8" stroke="#3E8E5A" stroke-width="1.5"/><path d="M4 18l5-4 4 3 3-2 4 3" stroke="#3E8E5A" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
-          <div>
-            <h4>バナー・グラフィック</h4>
-            <p>SNS告知バナーや名刺などのグラフィック制作。媒体のサイズや用途に合わせて展開します。</p>
-          </div>
-        </div>
-      </div>
+    <dl class="skill-list">
+      <div class="row"><dt>HTML／CSS</dt><dd>県旗シリーズ・世界の国サイト・架空企業サイトの静的4件と、このサイトのコーディング、レスポンシブ対応に使用。</dd></div>
+      <div class="row"><dt>WordPress</dt><dd>ノエルマーケット2026とベーカリーカフェ 麦の実の構築、架空企業サイト4件のカスタムテーマ開発（カスタム投稿タイプ・カテゴリ運用）に使用。</dd></div>
+      <div class="row"><dt>Figma</dt><dd>ノエルマーケット2026、ベーカリーカフェ 麦の実などのデザインカンプ作成に使用。</dd></div>
+      <div class="row"><dt>Illustrator</dt><dd>バナーデザイン10点と名刺デザイン7種、サイトのロゴ・グラフィック要素の制作に使用。</dd></div>
+      <div class="row"><dt>Photoshop</dt><dd>バナーデザイン10点と名刺デザイン7種、サイト画像の加工・調整に使用。</dd></div>
+      <div class="row"><dt>JavaScript</dt><dd>このサイトの作品詳細表示など、基礎的な動きの実装に使用。</dd></div>
+    </dl>
+    <div class="qualification">
+      <h3>資格</h3>
+      <p>サーティファイ Webクリエイター能力認定試験 HTML5エキスパート合格</p>
     </div>
   </div>
 </section>
 
-<!-- Contact -->
 <div class="contact" id="contact">
   <div class="wrap">
     <div class="en">CONTACT</div>
-    <h2>お仕事のご相談は<br>こちらから</h2>
-    <p>Webサイト制作のご依頼・ご相談を受け付けています。<br>まだ駆け出しですが、一件ずつ丁寧に向き合います。<br>まずはお気軽にお問い合わせください。</p>
-    <a class="btn" href="mailto:zekutajo@gmail.com">メールでお問い合わせ</a>
+    <h2>採用・選考に関する<br>ご連絡はこちらから</h2>
+    <p>採用担当者さまへ。面談日程や選考に関するご連絡は、下記のメールアドレスへお願いいたします。<br>掲載作品の制作区分や担当範囲についてのご質問も、こちらで受け付けています。</p>
+    <a class="btn" href="mailto:zekutajo@gmail.com?subject=%E6%8E%A1%E7%94%A8%E3%83%BB%E9%81%B8%E8%80%83%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E9%80%A3%E7%B5%A1">メールで連絡する</a>
+    <p class="mail-addr">zekutajo@gmail.com</p>
   </div>
   <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="芽と根のモチーフ">
     <defs>
@@ -344,18 +309,16 @@
   </svg>
 </div>
 
-<!-- Footer -->
 <footer>
   <div class="foot-top">
     <div>
       <div class="name">MOGI SEIICHI</div>
-      <div class="role">WEB DESIGNER</div>
+      <div class="role">WEBデザイナー志望</div>
     </div>
     <div class="foot-nav">
-      <a href="#about">About</a>
       <a href="#works">Works</a>
+      <a href="#about">Profile</a>
       <a href="#skills">Skills</a>
-      <a href="#services">Services</a>
       <a href="#contact">Contact</a>
     </div>
   </div>
@@ -365,15 +328,14 @@
   </div>
 </footer>
 
-<!-- Work detail modal -->
 <div class="modal-overlay" id="workModal">
-  <div class="modal" role="dialog" aria-modal="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
     <div class="m-visual" id="mVisual"><button class="m-close" id="mClose" aria-label="閉じる">×</button></div>
     <div class="m-body">
       <div class="m-cat" id="mCat"></div>
       <div class="m-title" id="mTitle"></div>
       <p class="m-lead" id="mLead"></p>
-      <h5 id="mGalleryHead" style="display:none">作品ギャラリー</h5>
+      <h5 id="mGalleryHead" style="display:none">作品ギャラリー（画像をクリックで原寸表示）</h5>
       <div class="m-gallery" id="mGallery"></div>
       <h5 id="mLinksHead" style="display:none">サイトを開く</h5>
       <div class="m-links" id="mLinks"></div>
