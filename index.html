@@ -4,110 +4,93 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MOGI SEIICHI — Portfolio</title>
-<meta name="description" content="MOGI SEIICHI のポートフォリオ。ちっぽけな僕の、大きな夢。Webデザイナー志望。デザインカンプ・コーディング・WordPress構築。北海道札幌市。職業訓練修了予定2027年2月。">
+<meta name="description" content="MOGI SEIICHI のポートフォリオ。ちっぽけな僕の、大きな夢。Webデザイナー志望。デザインカンプ／コーディング／サイト構築。北海道札幌市。職業訓練修了予定2027年2月。">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip" href="#works">作品へ移動</a>
 
-<header>
-  <div class="logo">
-    <span class="name">My Portfolio</span>
-    <span class="dot"></span>
-    <span class="role">PORTFOLIO</span>
-  </div>
-  <nav>
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="MOGI SEIICHI トップへ">
+    <span class="brand-mark" aria-hidden="true">M</span>
+    <span class="brand-name">MOGI SEIICHI</span>
+    <span class="brand-role">PORTFOLIO</span>
+  </a>
+  <nav aria-label="ページ内ナビゲーション">
     <a href="#works">Works</a>
     <a href="#about">Profile</a>
     <a href="#skills">Skills</a>
-    <a href="#contact" class="cta">Contact</a>
+    <a href="#contact" class="nav-cta">Contact ↗</a>
   </nav>
 </header>
 
-<div class="hero">
-  <div class="scroll">SCROLL</div>
-  <div class="wrap hero-inner">
-    <div class="kicker">PORTFOLIO — MOGI SEIICHI</div>
-    <h1>ちっぽけな僕の、<br><span class="aqua">大きな夢</span>。</h1>
-    <ul class="fv-info">
-      <li>MOGI SEIICHI</li>
-      <li>Webデザイナー志望</li>
-      <li>デザインカンプ・コーディング・WordPress構築</li>
-      <li>北海道札幌市</li>
-      <li>職業訓練修了予定2027年2月</li>
+<main id="top">
+  <!-- FV : 02 文字を大きく -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-ghost" aria-hidden="true">DREAM</div>
+    <div class="hero-inner">
+      <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>PORTFOLIO — MOGI SEIICHI</p>
+      <h1 id="hero-title">
+        <span class="h-line">ちっぽけな僕の、</span>
+        <span class="h-line h-line-big"><em>大きな夢。</em></span>
+      </h1>
+      <div class="hero-sub">
+        <p class="lead">MOGI SEIICHI のポートフォリオです。まだ何者でもない僕ですが、デザインで一人でも多くの人を笑顔にできるよう、情報整理と余白の設計を磨いています。デザインカンプからコーディング、サイト構築まで、手段に縛られず一貫して行います。</p>
+        <a class="hero-cta" href="#works">代表作を見る <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <div class="hero-badge" aria-hidden="true">
+      <svg viewBox="0 0 120 120">
+        <defs><path id="badge-circle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+        <circle cx="60" cy="60" r="58" class="badge-bg"/>
+        <text><textPath href="#badge-circle">SMALL ME ★ BIG DREAM ★ MOGI ★ </textPath></text>
+        <path class="badge-star" d="M60 42l5.2 11.4 12.5 1.4-9.3 8.5 2.6 12.3L60 69.4l-11 6.2 2.6-12.3-9.3-8.5 12.5-1.4z"/>
+      </svg>
+    </div>
+    <!-- FV直下の職種情報 -->
+    <ul class="fv-info" aria-label="基本情報">
+      <li><span>NAME</span>MOGI SEIICHI</li>
+      <li><span>FIELD</span>Webデザイナー志望</li>
+      <li><span>SCOPE</span>デザインカンプ／コーディング／サイト構築</li>
+      <li><span>BASE</span>北海道札幌市</li>
+      <li><span>STATUS</span>職業訓練修了予定2027年2月</li>
     </ul>
-    <p class="lead">MOGI SEIICHI のポートフォリオです。まだ何者でもない僕ですが、デザインで一人でも多くの人を笑顔にできるよう、情報整理と余白の設計を磨いています。デザインカンプからコーディング、WordPress構築まで一貫して行います。</p>
-    <div class="meta">
-      <span class="swatch"></span>
-      <span>KEY COLOR — Sprout Green</span>
+    <!-- 03 写真を3枚並べる（代表作への入口） -->
+    <div class="hero-trio" aria-label="代表作3点への入口">
+      <a href="#work-01">
+        <img src="img/thumbs/work-01.jpg" alt="ノエルマーケット2026 サイトのトップ画面">
+        <span class="trio-label"><b>01</b>ノエルマーケット2026</span>
+      </a>
+      <a href="#work-02">
+        <img src="img/thumbs/work-04.jpg" alt="架空企業サイト シリーズの代表4サイトの画面">
+        <span class="trio-label"><b>02</b>架空企業サイト シリーズ</span>
+      </a>
+      <a href="#work-03">
+        <img src="img/thumbs/work-09.jpg" alt="県旗シリーズの代表4サイトの画面">
+        <span class="trio-label"><b>03</b>県旗シリーズ</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>INFORMATION DESIGN ★ TYPOGRAPHY ★ CODING ★ COLOR ★ LAYOUT ★ SMALL ME, BIG DREAM ★&nbsp;</span>
+      <span>INFORMATION DESIGN ★ TYPOGRAPHY ★ CODING ★ COLOR ★ LAYOUT ★ SMALL ME, BIG DREAM ★&nbsp;</span>
     </div>
   </div>
-  <div class="hero-art">
-    <!-- PC用：葉・太陽・芽が歪まないよう比率を固定（slice） -->
-    <svg class="art-pc" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="芽と根のモチーフ">
-      <defs>
-        <clipPath id="pc-leaf"><path d="M1050,152 C1078,112 1114,92 1152,94 C1146,134 1112,158 1076,160 C1062,160 1053,157 1050,152 Z"/></clipPath>
-      </defs>
-      <circle cx="1280" cy="70" r="58" fill="#F2C94C" opacity="0.16"/>
-      <circle cx="1280" cy="70" r="38" fill="#F2C94C" opacity="0.5"/>
-      <path d="M0,214 C360,196 720,222 1080,208 C1260,201 1360,212 1440,206 L1440,360 L0,360 Z" fill="#E2F2DC"/>
-      <path d="M0,250 C300,240 700,252 960,244 C1000,240 1020,224 1050,224 C1080,224 1100,240 1140,244 C1260,250 1360,246 1440,242 L1440,360 L0,360 Z" fill="#7BC47F"/>
-      <path d="M0,302 C180,292 340,306 520,296 C700,287 860,304 1040,295 C1200,287 1330,300 1440,293 L1440,360 L0,360 Z" fill="#58B368" opacity="0.55"/>
-      <!-- 根：下方向へ伸び、Worksへ視線を誘導する（左右非対称） -->
-      <path d="M1050,230 C1048,268 1052,310 1048,360" stroke="#2F7A48" stroke-width="6" stroke-linecap="round" fill="none"/>
-      <path d="M1050,248 C1018,268 990,278 958,284 M1050,262 C1076,280 1098,288 1122,292 M1049,284 C1026,306 1006,318 982,330 M1050,296 C1068,312 1084,320 1104,326 M1048,318 C1032,334 1018,344 1000,352 M1049,330 C1060,342 1072,350 1086,356" stroke="#2F7A48" stroke-width="4" stroke-linecap="round" fill="none"/>
-      <path d="M998,282 C986,294 974,302 960,308 M1098,288 C1108,298 1118,304 1130,308 M1024,312 C1014,324 1004,332 990,338 M1038,300 C1028,312 1020,322 1014,332 M1082,320 C1090,330 1098,336 1108,340 M1046,340 C1038,350 1030,356 1020,360" stroke="#2F7A48" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.6"/>
-      <circle cx="1043" cy="330" r="2.4" fill="#EAF6E3" opacity="0.5"/>
-      <circle cx="1053" cy="348" r="1.9" fill="#EAF6E3" opacity="0.4"/>
-      <!-- 茎と葉（1枚葉・葉脈つき） -->
-      <path d="M1050,228 C1050,202 1052,178 1050,154" stroke="#2F7A48" stroke-width="9" stroke-linecap="round" fill="none"/>
-      <path d="M1050,152 C1078,112 1114,92 1152,94 C1146,134 1112,158 1076,160 C1062,160 1053,157 1050,152 Z" fill="#3E8E5A"/>
-      <g clip-path="url(#pc-leaf)">
-        <path d="M1056,153 C1086,132 1118,112 1148,97" stroke="#256B3E" stroke-width="3" stroke-linecap="round" fill="none"/>
-        <path d="M1086,132 C1090,122 1096,114 1104,108 M1112,116 C1117,108 1124,101 1133,97 M1088,136 C1094,143 1102,149 1111,152 M1114,120 C1120,127 1129,132 1139,134" stroke="#256B3E" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.55"/>
-      </g>
-      <circle cx="150" cy="90" r="8" fill="#58B368" opacity="0.25"/>
-      <circle cx="205" cy="128" r="5" fill="#58B368" opacity="0.2"/>
-    </svg>
-    <!-- モバイル用：横圧縮を避けるため専用SVGに分離 -->
-    <svg class="art-mobile" viewBox="0 0 390 360" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="芽と根のモチーフ">
-      <defs>
-        <clipPath id="m-leaf"><path d="M228,168 C250,140 278,128 306,132 C301,160 274,178 248,177 C237,176 230,173 228,168 Z"/></clipPath>
-      </defs>
-      <circle cx="322" cy="64" r="46" fill="#F2C94C" opacity="0.16"/>
-      <circle cx="322" cy="64" r="30" fill="#F2C94C" opacity="0.5"/>
-      <path d="M0,220 C120,208 260,224 390,214 L390,360 L0,360 Z" fill="#E2F2DC"/>
-      <path d="M0,256 C90,248 150,252 190,246 C205,242 212,232 228,232 C244,232 252,242 268,246 C310,252 350,250 390,247 L390,360 L0,360 Z" fill="#7BC47F"/>
-      <path d="M0,308 C60,300 120,310 185,301 C250,293 320,307 390,300 L390,360 L0,360 Z" fill="#58B368" opacity="0.55"/>
-      <path d="M228,238 C226,272 230,312 227,360" stroke="#2F7A48" stroke-width="5.5" stroke-linecap="round" fill="none"/>
-      <path d="M228,256 C202,274 180,282 154,288 M228,268 C250,284 268,291 288,295 M227,292 C208,310 194,320 174,330 M228,302 C244,316 256,323 272,328 M227,324 C214,336 202,345 188,352 M228,334 C238,344 248,351 260,356" stroke="#2F7A48" stroke-width="3.5" stroke-linecap="round" fill="none"/>
-      <path d="M188,284 C180,293 172,299 160,303 M262,291 C270,299 278,304 288,307 M202,316 C194,325 186,331 176,335 M216,306 C208,316 202,324 196,333 M252,322 C260,330 268,335 278,338" stroke="#2F7A48" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.6"/>
-      <circle cx="222" cy="332" r="2.2" fill="#EAF6E3" opacity="0.5"/>
-      <circle cx="231" cy="350" r="1.8" fill="#EAF6E3" opacity="0.4"/>
-      <path d="M228,236 C228,212 229,192 228,170" stroke="#2F7A48" stroke-width="8" stroke-linecap="round" fill="none"/>
-      <path d="M228,168 C250,140 278,128 306,132 C301,160 274,178 248,177 C237,176 230,173 228,168 Z" fill="#3E8E5A"/>
-      <g clip-path="url(#m-leaf)">
-        <path d="M233,169 C256,153 280,141 302,135" stroke="#256B3E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
-        <path d="M256,153 C260,145 265,139 272,134 M278,142 C283,135 289,130 297,127 M258,157 C264,163 271,168 279,170 M280,146 C286,152 293,156 301,158" stroke="#256B3E" stroke-width="1.8" stroke-linecap="round" fill="none" opacity="0.55"/>
-      </g>
-      <circle cx="52" cy="96" r="6" fill="#58B368" opacity="0.25"/>
-      <circle cx="92" cy="126" r="4" fill="#58B368" opacity="0.2"/>
-    </svg>
-  </div>
-</div>
 
-<section class="works" id="works">
-  <div class="wrap">
+  <!-- WORKS -->
+  <section class="works" id="works" aria-labelledby="works-title">
     <div class="sec-head">
-      <div>
-        <div class="en">WORKS</div>
-        <h2>制作作品</h2>
-      </div>
-      <p class="note">職業訓練の課題と自主制作です。<br>一つひとつが、夢への一歩です。</p>
+      <p class="sec-en">WORKS <span>08</span></p>
+      <h2 id="works-title">制作作品</h2>
+      <p class="sec-note">職業訓練の課題と自主制作です。<br>一つひとつが、夢への一歩です。</p>
     </div>
     <p class="works-count">掲載は全8件です。シリーズは1件として数えています。内訳は、Webサイト6件（単独3件＋シリーズ3件＝実サイト25件）と、グラフィック2件（バナー10点・名刺7種）です。各作品のリンクから、実際のページや原寸画像を開けます。架空の企業・店舗・イベントを題材にした作品は、その旨を制作区分に明記しています。</p>
 
-    <h3 class="works-sub">代表作<span>FEATURED WORKS 01–03</span></h3>
-    <article class="work featured">
+    <h3 class="works-sub"><span class="sub-en">FEATURED WORKS 01–03</span>代表作</h3>
+    <div class="featured-list">
+<article id="work-01" class="work featured">
         <div class="thumb"><img src="img/thumbs/work-01.jpg" alt="ノエルマーケット2026 サイトのトップ画面" loading="lazy"><span class="no">01</span></div>
         <div class="body">
           <div class="cat">WEB SITE — WordPress</div>
@@ -120,7 +103,7 @@
           <button type="button" class="more-btn" data-work="0">詳しく見る</button>
         </div>
       </article>
-<article class="work featured">
+<article id="work-02" class="work featured">
         <div class="thumb"><img src="img/thumbs/work-04.jpg" alt="架空企業サイト シリーズの代表4サイトの画面" loading="lazy"><span class="no">02</span></div>
         <div class="body">
           <div class="cat">WEB SITE — Design Practice</div>
@@ -133,7 +116,7 @@
           <button type="button" class="more-btn" data-work="1">詳しく見る</button>
         </div>
       </article>
-<article class="work featured">
+<article id="work-03" class="work featured">
         <div class="thumb"><img src="img/thumbs/work-09.jpg" alt="県旗シリーズの代表4サイトの画面" loading="lazy"><span class="no">03</span></div>
         <div class="body">
           <div class="cat">WEB SITE — Design Practice</div>
@@ -146,9 +129,11 @@
           <button type="button" class="more-btn" data-work="2">詳しく見る</button>
         </div>
       </article>
+    </div>
 
-    <h3 class="works-sub">その他の作品<span>WORKS 04–08</span></h3>
-    <article class="work rest">
+    <h3 class="works-sub"><span class="sub-en">WORKS 04–08</span>その他の作品</h3>
+    <div class="rest-list">
+<article id="work-04" class="work rest">
         <div class="thumb"><img src="img/thumbs/work-02.jpg" alt="ベーカリーカフェ 麦の実 サイトのトップ画面" loading="lazy"><span class="no">04</span></div>
         <div class="body">
           <div class="cat">WEB SITE — WordPress</div>
@@ -161,7 +146,7 @@
           <button type="button" class="more-btn" data-work="3">詳しく見る</button>
         </div>
       </article>
-<article class="work rest">
+<article id="work-05" class="work rest">
         <div class="thumb"><img src="img/thumbs/work-07.jpg" alt="世界の国サイト シリーズの代表4サイトの画面" loading="lazy"><span class="no">05</span></div>
         <div class="body">
           <div class="cat">WEB SITE — Design Practice</div>
@@ -170,11 +155,11 @@
           <p class="aim"><span>目的</span>国ごとに、その土地らしい産業を1つ選び、世界観を丸ごと変えて設計すること。</p>
           <p class="aim"><span>工夫</span>配色・写真・タイポグラフィを国ごとに切り替え、画像はすべてオリジナル生成で統一しました。</p>
           <dl class="work-meta"><div class="row"><dt>制作区分</dt><dd>自主制作（架空案件）</dd></div><div class="row"><dt>担当範囲</dt><dd>企画・デザイン・コーディング</dd></div><div class="row"><dt>使用ツール</dt><dd>HTML／CSS／Illustrator／Photoshop</dd></div><div class="row"><dt>制作期間</dt><dd>—</dd></div></dl>
-          <ul class="work-links"><li><a href="sites/flags/italy/index.html" target="_blank" rel="noopener">イタリア — OLIO VERDE<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/france/index.html" target="_blank" rel="noopener">フランス — MAISON LUMIÈRE<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/germany/index.html" target="_blank" rel="noopener">ドイツ — VEKTOR PRÄZISION<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/greece/index.html" target="_blank" rel="noopener">ギリシャ — THALASSA<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/finland/index.html" target="_blank" rel="noopener">フィンランド — PUU &amp; LÖYLY<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/brazil/index.html" target="_blank" rel="noopener">ブラジル — CAFÉ SOLAR<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/palestine/index.html" target="_blank" rel="noopener">パレスチナ — BETHLEHEM CRAFT<span aria-hidden="true"> ↗</span></a></li></ul>
-          <button type="button" class="more-btn" data-work="4">詳しく見る</button>
         </div>
+        <ul class="work-links"><li><a href="sites/flags/italy/index.html" target="_blank" rel="noopener">イタリア — OLIO VERDE<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/france/index.html" target="_blank" rel="noopener">フランス — MAISON LUMIÈRE<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/germany/index.html" target="_blank" rel="noopener">ドイツ — VEKTOR PRÄZISION<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/greece/index.html" target="_blank" rel="noopener">ギリシャ — THALASSA<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/finland/index.html" target="_blank" rel="noopener">フィンランド — PUU &amp; LÖYLY<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/brazil/index.html" target="_blank" rel="noopener">ブラジル — CAFÉ SOLAR<span aria-hidden="true"> ↗</span></a></li><li><a href="sites/flags/palestine/index.html" target="_blank" rel="noopener">パレスチナ — BETHLEHEM CRAFT<span aria-hidden="true"> ↗</span></a></li></ul>
+        <button type="button" class="more-btn" data-work="4">詳しく見る</button>
       </article>
-<article class="work rest">
+<article id="work-06" class="work rest">
         <div class="thumb"><img src="img/thumbs/work-05.jpg" alt="バナーデザインの代表4点" loading="lazy"><span class="no">06</span></div>
         <div class="body">
           <div class="cat">GRAPHIC — Banner</div>
@@ -187,7 +172,7 @@
           <button type="button" class="more-btn" data-work="5">詳しく見る</button>
         </div>
       </article>
-<article class="work rest">
+<article id="work-07" class="work rest">
         <div class="thumb"><img src="img/thumbs/work-06.jpg" alt="名刺デザインの代表4種" loading="lazy"><span class="no">07</span></div>
         <div class="body">
           <div class="cat">GRAPHIC — Branding</div>
@@ -200,52 +185,37 @@
           <button type="button" class="more-btn" data-work="6">詳しく見る</button>
         </div>
       </article>
-<article class="work rest">
+<article id="work-08" class="work rest">
         <div class="thumb"><img src="img/thumbs/work-03.jpg" alt="MOGI ポートフォリオサイトのトップ画面" loading="lazy"><span class="no">08</span></div>
         <div class="body">
           <div class="cat">WEB SITE — Portfolio</div>
           <h3>MOGI ポートフォリオサイト</h3>
-          <p class="lead">このサイトです。キーカラー「Sprout Green」を通し色に、余白と芽と根のモチーフで統一したポートフォリオです。</p>
+          <p class="lead">このサイトです。黒地に大きな文字、写真いっぱいの代表作、3枚並べの入口を組み合わせ、エメラルドグリーン／ターコイズ／ティファニーブルー／黒で統一したポートフォリオです。</p>
           <p class="aim"><span>目的</span>採用担当者が、代表作から作品一覧、プロフィール、連絡先まで迷わず辿れること。</p>
-          <p class="aim"><span>工夫</span>代表作3点を前へ置き、各作品から実際のページへ直接接続。スマートフォンでも崩れないレスポンシブ対応にしています。</p>
+          <p class="aim"><span>工夫</span>代表作3点を前へ置き、各作品から実際のページへ直接接続。作品に別枠を作らず上から下へ一続きに流し、スマートフォンでも崩れないレスポンシブ対応にしています。</p>
           <dl class="work-meta"><div class="row"><dt>制作区分</dt><dd>自主制作</dd></div><div class="row"><dt>担当範囲</dt><dd>デザイン・コーディング</dd></div><div class="row"><dt>使用ツール</dt><dd>HTML／CSS／JavaScript／VS Code</dd></div><div class="row"><dt>制作期間</dt><dd>—</dd></div></dl>
           <ul class="work-links"><li><a href="index.html" target="_blank" rel="noopener">MOGI ポートフォリオサイト（このページ）<span aria-hidden="true"> ↗</span></a></li></ul>
           <button type="button" class="more-btn" data-work="7">詳しく見る</button>
         </div>
       </article>
-  </div>
-</section>
+    </div>
+  </section>
 
-<section class="about" id="about">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="en">PROFILE</div>
-        <h2>プロフィール</h2>
-      </div>
-      <p class="note">「まだ何者でもない。<br>だから、一つずつ積み上げる。」</p>
+  <!-- PROFILE -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="about-ghost" aria-hidden="true">PROFILE</div>
+    <div class="sec-head sec-head-dark">
+      <p class="sec-en">PROFILE</p>
+      <h2 id="about-title">プロフィール</h2>
+      <p class="sec-note">「まだ何者でもない。<br>だから、一つずつ積み上げる。」</p>
     </div>
     <div class="about-grid">
-      <div class="about-visual">
-        <svg viewBox="0 0 420 520" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <clipPath id="a-leaf"><path d="M210,312 C230,288 252,277 272,282 C266,306 242,320 222,318 C215,317 211,315 210,312 Z"/></clipPath>
-          </defs>
-          <circle cx="322" cy="108" r="40" fill="#F2C94C" opacity="0.5"/>
-          <path d="M0,360 C90,315 170,395 260,358 C330,330 375,375 420,350 L420,520 L0,520 Z" fill="#FFFFFF" opacity="0.22"/>
-          <path d="M0,420 C100,380 185,455 275,420 C345,392 380,432 420,410 L420,520 L0,520 Z" fill="#FFFFFF" opacity="0.3"/>
-          <path d="M210,408 C210,368 211,338 210,314" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.85"/>
-          <path d="M210,312 C230,288 252,277 272,282 C266,306 242,320 222,318 C215,317 211,315 210,312 Z" fill="#FFFFFF" opacity="0.95"/>
-          <g clip-path="url(#a-leaf)">
-            <path d="M214,313 C232,300 250,290 268,285" stroke="#58B368" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.7"/>
-            <path d="M232,300 C237,293 243,288 250,284 M250,291 C256,285 262,281 269,279 M234,304 C241,309 249,313 258,314" stroke="#58B368" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.55"/>
-          </g>
-        </svg>
-        <div class="cap">MOGI SEIICHI — WEBデザイナー志望</div>
+      <div class="about-statement">
+        <p class="statement">まだ何者でもない。<br>だから、<em>一つずつ</em><br>積み上げる。</p>
+        <p class="statement-name">MOGI SEIICHI<span>WEBデザイナー志望</span></p>
       </div>
       <div class="about-text">
-        <h3>まだ何者でもない。<br>だから、一つずつ積み上げる。</h3>
-        <p>MOGI SEIICHI です。Webデザイナーを目指して職業訓練で学びながら、デザインカンプの作成からコーディング、WordPress構築までを一貫して行えるよう、一つずつ技術を積み上げています。2027年2月に職業訓練を修了する予定です。</p>
+        <p>MOGI SEIICHI です。Webデザイナーを目指して職業訓練で学びながら、デザインカンプの作成からコーディング、サイト構築までを一貫して行えるよう、一つずつ技術を積み上げています。2027年2月に職業訓練を修了する予定です。</p>
         <p>制作では『これができたら、何人のお客様を笑顔にできるか』を起点に、情報を整理して伝わる順番を設計します。まだ駆け出しですが、デザインカンプと実装の両方を行き来できることが今の強みです。</p>
         <dl class="about-facts">
           <div class="row"><dt>NAME</dt><dd>MOGI SEIICHI</dd></div>
@@ -257,17 +227,14 @@
         </dl>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="skills">
-  <div class="wrap">
+  <!-- SKILLS -->
+  <section class="skills" id="skills" aria-labelledby="skills-title">
     <div class="sec-head">
-      <div>
-        <div class="en">SKILLS &amp; QUALIFICATION</div>
-        <h2>スキル・資格</h2>
-      </div>
-      <p class="note">どの作品で、何に使ったかを<br>あわせて書いています。</p>
+      <p class="sec-en">SKILLS &amp; QUALIFICATION</p>
+      <h2 id="skills-title">スキル・資格</h2>
+      <p class="sec-note">どの作品で、何に使ったかを<br>あわせて書いています。</p>
     </div>
     <dl class="skill-list">
       <div class="row"><dt>HTML／CSS</dt><dd>県旗シリーズ・世界の国サイト・架空企業サイトの静的4件と、このサイトのコーディング、レスポンシブ対応に使用。</dd></div>
@@ -278,53 +245,40 @@
       <div class="row"><dt>JavaScript</dt><dd>このサイトの作品詳細表示など、基礎的な動きの実装に使用。</dd></div>
     </dl>
     <div class="qualification">
+      <p class="q-en">QUALIFICATION</p>
       <h3>資格</h3>
-      <p>サーティファイ Webクリエイター能力認定試験 HTML5エキスパート合格</p>
+      <p class="q-name">サーティファイ Webクリエイター能力認定試験 HTML5エキスパート合格</p>
     </div>
-  </div>
-</section>
+  </section>
 
-<div class="contact" id="contact">
-  <div class="wrap">
-    <div class="en">CONTACT</div>
-    <h2>採用・選考に関する<br>ご連絡はこちらから</h2>
-    <p>採用担当者さまへ。面談日程や選考に関するご連絡は、下記のメールアドレスへお願いいたします。<br>掲載作品の制作区分や担当範囲についてのご質問も、こちらで受け付けています。</p>
-    <a class="btn" href="mailto:zekutajo@gmail.com?subject=%E6%8E%A1%E7%94%A8%E3%83%BB%E9%81%B8%E8%80%83%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E9%80%A3%E7%B5%A1">メールで連絡する</a>
+  <!-- CONTACT -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="contact-ghost" aria-hidden="true">CONTACT</div>
+    <p class="sec-en sec-en-light">CONTACT</p>
+    <h2 id="contact-title">採用・選考に関する<br>ご連絡は<em>こちら</em>から</h2>
+    <p class="contact-lead">採用担当者さまへ。面談日程や選考に関するご連絡は、下記のメールアドレスへお願いいたします。<br>掲載作品の制作区分や担当範囲についてのご質問も、こちらで受け付けています。</p>
+    <a class="contact-btn" href="mailto:zekutajo@gmail.com?subject=%E6%8E%A1%E7%94%A8%E3%83%BB%E9%81%B8%E8%80%83%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E9%80%A3%E7%B5%A1">メールで連絡する <span aria-hidden="true">↗</span></a>
     <p class="mail-addr">zekutajo@gmail.com</p>
-  </div>
-  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="芽と根のモチーフ">
-    <defs>
-      <clipPath id="c-leaf"><path d="M720,40 C732,26 746,20 758,22 C756,36 744,45 732,45 C726,45 721,43 720,40 Z"/></clipPath>
-    </defs>
-    <circle cx="796" cy="20" r="11" fill="#F2C94C" opacity="0.55"/>
-    <path d="M0,55 C320,20 560,75 860,48 C1120,26 1280,62 1440,42 L1440,90 L0,90 Z" fill="#B7DFB0"/>
-    <path d="M0,72 C340,45 600,85 900,66 C1160,50 1300,78 1440,62 L1440,90 L0,90 Z" fill="#7BC47F"/>
-    <path d="M720,70 C718,78 719,84 718,90 M720,76 C713,80 707,82 701,84 M720,79 C727,83 732,85 738,86" stroke="#2F7A48" stroke-width="2.6" stroke-linecap="round" fill="none"/>
-    <path d="M720,70 C720,60 721,50 720,42" stroke="#2F7A48" stroke-width="4" stroke-linecap="round" fill="none"/>
-    <path d="M720,40 C732,26 746,20 758,22 C756,36 744,45 732,45 C726,45 721,43 720,40 Z" fill="#3E8E5A"/>
-    <g clip-path="url(#c-leaf)">
-      <path d="M723,41 C733,34 744,28 755,24" stroke="#256B3E" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-      <path d="M734,33 C737,29 741,26 745,24 M736,36 C740,39 744,41 749,42" stroke="#256B3E" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.55"/>
-    </g>
-  </svg>
-</div>
+  </section>
+</main>
 
 <footer>
   <div class="foot-top">
     <div>
-      <div class="name">MOGI SEIICHI</div>
-      <div class="role">WEBデザイナー志望</div>
+      <p class="foot-name">MOGI SEIICHI</p>
+      <p class="foot-role">WEBデザイナー志望 — 北海道札幌市</p>
     </div>
-    <div class="foot-nav">
+    <nav class="foot-nav" aria-label="フッターナビゲーション">
       <a href="#works">Works</a>
       <a href="#about">Profile</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
-    </div>
+      <a href="#top">Top ↑</a>
+    </nav>
   </div>
   <div class="foot-bottom">
     <span>© 2026 MOGI SEIICHI</span>
-    <span>KEY COLOR — Sprout Green</span>
+    <span>EMERALD / TURQUOISE / TIFFANY BLUE / BLACK</span>
   </div>
 </footer>
 
